@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 526" width="640" height="526" role="img" aria-labelledby="dv71eba9-t dv71eba9-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv71eba9-t">Alibi timeline - the night of the sale</title>
+<desc id="dv71eba9-d">Gantt chart: Alibi timeline - the night of the sale. 9 rows: Margaux — Sale room, on the rostrum (claimed), 1 Jan, 19:30–2 Jan, 00:00; Dieter — Security office, at his post (claimed), 1 Jan, 19:00–2 Jan, 00:00; Celeste — Sale room, with champagne (claimed), 1 Jan, 21:30–2 Jan, 00:00; Tomás, 1 Jan, 19:00 (milestone); Ingrid — Appraisal room, working (claimed), 19:00–21:20; Ingrid — On stage (80 witnesses) (verified), 23:30–23:50; Display case — Case open (intake) (verified), 19:05–19:20; Display case — Case open (authentication) (verified), 21:10–21:20; Display case — Case closed, not opened (verified), 21:20–23:47. Marked: 19:00 (1 Jan 2000, 19:00), 20:00 (1 Jan 2000, 20:00), 21:00 (1 Jan 2000, 21:00), 22:00 (1 Jan 2000, 22:00), 23:00 (1 Jan 2000, 23:00), 00:00 (2 Jan 2000, 00:00).</desc>
+<rect width="640" height="526" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Alibi timeline - the night of the sale</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Clock time, 19:00–00:00</text>
+</g>
+<g transform="translate(20 64)"><!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="297.08" y1="18" x2="297.08" y2="442" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="443.23" y1="18" x2="443.23" y2="442" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="589.39" y1="18" x2="589.39" y2="442" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<line x1="214" y1="18" x2="600" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="297.08" y1="14" x2="297.08" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="443.23" y1="14" x2="443.23" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="589.39" y1="14" x2="589.39" y2="18" stroke="#000000" stroke-width="1"/>
+</g><!--Lane: Dieter--><g data-part="lane-dieter"><title>Lane: Dieter</title>
+<line x1="0" y1="111" x2="600" y2="111" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Celeste--><g data-part="lane-celeste"><title>Lane: Celeste</title>
+<line x1="0" y1="163" x2="600" y2="163" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: no group--><g data-part="lane-no-group"><title>Lane: no group</title>
+<line x1="0" y1="215" x2="600" y2="215" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Ingrid--><g data-part="lane-ingrid"><title>Lane: Ingrid</title>
+<line x1="0" y1="251" x2="600" y2="251" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Display case--><g data-part="lane-display-case"><title>Lane: Display case</title>
+<line x1="0" y1="333" x2="600" y2="333" stroke="#000000" stroke-width="0.75"/>
+</g><!--19:00: 1 Jan 2000, 19:00--><line x1="224.61" y1="22" x2="224.61" y2="442" stroke="#000000" stroke-width="1" data-part="marker-19-00" data-role="mark"><title>19:00: 1 Jan 2000, 19:00</title></line><!--20:00: 1 Jan 2000, 20:00--><line x1="297.69" y1="22" x2="297.69" y2="442" stroke="#000000" stroke-width="1" data-part="marker-20-00" data-role="mark"><title>20:00: 1 Jan 2000, 20:00</title></line><!--21:00: 1 Jan 2000, 21:00--><line x1="370.77" y1="22" x2="370.77" y2="442" stroke="#000000" stroke-width="1" data-part="marker-21-00" data-role="mark"><title>21:00: 1 Jan 2000, 21:00</title></line><!--22:00: 1 Jan 2000, 22:00--><line x1="443.84" y1="22" x2="443.84" y2="442" stroke="#000000" stroke-width="1" data-part="marker-22-00" data-role="mark"><title>22:00: 1 Jan 2000, 22:00</title></line><!--23:00: 1 Jan 2000, 23:00--><line x1="516.92" y1="22" x2="516.92" y2="442" stroke="#000000" stroke-width="1" data-part="marker-23-00" data-role="mark"><title>23:00: 1 Jan 2000, 23:00</title></line><!--00:00: 2 Jan 2000, 00:00--><line x1="590" y1="37" x2="590" y2="442" stroke="#000000" stroke-width="1" data-part="marker-00-00" data-role="mark"><title>00:00: 2 Jan 2000, 00:00</title></line><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><rect x="260.54" y="84.5" width="328.85" height="17" fill="#6a74f2" stroke="#000000" stroke-width="1" data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="series"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title></rect><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><rect x="224" y="136.5" width="365.39" height="17" fill="#eb6834" stroke="#000000" stroke-width="1" data-part="dieter-security-office-at-his-post-claimed" data-role="series"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title></rect><!--Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00--><rect x="406.7" y="188.5" width="182.7" height="17" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="celeste-sale-room-with-champagne-claimed" data-role="series"><title>Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00</title></rect><!--Tomás: 1 Jan, 19:00--><path d="M224.61 224L233.61 233L224.61 242L215.61 233Z" fill="#ebebeb" stroke="#000000" stroke-width="1" stroke-linejoin="round" data-part="tomas" data-role="point"><title>Tomás: 1 Jan, 19:00</title></path><!--Ingrid — Appraisal room, working (claimed): 19:00–21:20--><rect x="224" y="276.5" width="170.52" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-appraisal-room-working-claimed" data-role="series"><title>Ingrid — Appraisal room, working (claimed): 19:00–21:20</title></rect><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><rect x="552.85" y="306.5" width="24.36" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-on-stage-80-witnesses-verified" data-role="series"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title></rect><!--Display case — Case open (intake) (verified): 19:05–19:20--><rect x="230.09" y="358.5" width="18.27" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-open-intake-verified" data-role="series"><title>Display case — Case open (intake) (verified): 19:05–19:20</title></rect><!--Display case — Case open (authentication) (verified): 21:10–21:20--><rect x="382.34" y="388.5" width="12.18" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-open-authentication-verified" data-role="series"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title></rect><!--Display case — Case closed, not opened (verified): 21:20–23:47--><rect x="394.52" y="418.5" width="179.04" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-closed-not-opened-verified" data-role="series"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title></rect><!--Time axis--><g data-part="x-axis" data-role="tick"><title>Time axis</title>
+<text x="297.08" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">1 Jan, 20:00</text>
+<text x="443.23" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">22:00</text>
+<text x="600" y="8.36" font-size="11" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">2 Jan</text>
+</g><!--19:00: 1 Jan 2000, 19:00--><g data-part="marker-19-00" data-role="label"><title>19:00: 1 Jan 2000, 19:00</title>
+<text x="228.61" y="30.36" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">19:00</text>
+</g><!--20:00: 1 Jan 2000, 20:00--><g data-part="marker-20-00" data-role="label"><title>20:00: 1 Jan 2000, 20:00</title>
+<text x="301.69" y="30.36" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">20:00</text>
+</g><!--21:00: 1 Jan 2000, 21:00--><g data-part="marker-21-00" data-role="label"><title>21:00: 1 Jan 2000, 21:00</title>
+<text x="374.77" y="30.36" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">21:00</text>
+</g><!--22:00: 1 Jan 2000, 22:00--><g data-part="marker-22-00" data-role="label"><title>22:00: 1 Jan 2000, 22:00</title>
+<text x="447.84" y="30.36" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">22:00</text>
+</g><!--23:00: 1 Jan 2000, 23:00--><g data-part="marker-23-00" data-role="label"><title>23:00: 1 Jan 2000, 23:00</title>
+<text x="520.92" y="30.36" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">23:00</text>
+</g><!--00:00: 2 Jan 2000, 00:00--><g data-part="marker-00-00" data-role="label"><title>00:00: 2 Jan 2000, 00:00</title>
+<text x="586" y="45.36" font-size="11" font-weight="500" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">00:00</text>
+</g><!--Lane: Margaux--><g data-part="lane-margaux" data-role="title"><title>Lane: Margaux</title>
+<text x="0" y="71" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Margaux</text>
+</g><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><g data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="tick"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="204" y="90.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Margaux — Sale room, on the rostrum</text>
+<text x="204" y="103.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Lane: Dieter--><g data-part="lane-dieter" data-role="title"><title>Lane: Dieter</title>
+<text x="0" y="123" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Dieter</text>
+</g><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="tick"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="204" y="142.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter — Security office, at his post</text>
+<text x="204" y="155.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Lane: Celeste--><g data-part="lane-celeste" data-role="title"><title>Lane: Celeste</title>
+<text x="0" y="175" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Celeste</text>
+</g><!--Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00--><g data-part="celeste-sale-room-with-champagne-claimed" data-role="tick"><title>Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00</title>
+<text x="204" y="194.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Celeste — Sale room, with champagne</text>
+<text x="204" y="207.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Tomás: 1 Jan, 19:00--><g data-part="tomas" data-role="tick"><title>Tomás: 1 Jan, 19:00</title>
+<text x="204" y="236.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás</text>
+</g><!--Lane: Ingrid--><g data-part="lane-ingrid" data-role="title"><title>Lane: Ingrid</title>
+<text x="0" y="263" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Ingrid</text>
+</g><!--Ingrid — Appraisal room, working (claimed): 19:00–21:20--><g data-part="ingrid-appraisal-room-working-claimed" data-role="tick"><title>Ingrid — Appraisal room, working (claimed): 19:00–21:20</title>
+<text x="204" y="282.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — Appraisal room, working</text>
+<text x="204" y="295.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="tick"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="204" y="312.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — On stage (80 witnesses)</text>
+<text x="204" y="325.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Lane: Display case--><g data-part="lane-display-case" data-role="title"><title>Lane: Display case</title>
+<text x="0" y="345" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Display case</text>
+</g><!--Display case — Case open (intake) (verified): 19:05–19:20--><g data-part="display-case-case-open-intake-verified" data-role="tick"><title>Display case — Case open (intake) (verified): 19:05–19:20</title>
+<text x="204" y="364.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case open (intake)</text>
+<text x="204" y="377.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Display case — Case open (authentication) (verified): 21:10–21:20--><g data-part="display-case-case-open-authentication-verified" data-role="tick"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title>
+<text x="204" y="394.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case open</text>
+<text x="204" y="407.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(authentication) (verified)</text>
+</g><!--Display case — Case closed, not opened (verified): 21:20–23:47--><g data-part="display-case-case-closed-not-opened-verified" data-role="tick"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title>
+<text x="204" y="424.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case closed, not opened</text>
+<text x="204" y="437.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><g data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="value"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="265.54" y="96.97" font-size="11" fill="#000000" stroke="#6a74f2" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:30–2 Jan, 00:00</text>
+</g><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="value"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="229" y="148.97" font-size="11" fill="#000000" stroke="#eb6834" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:00–2 Jan, 00:00</text>
+</g><!--Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00--><g data-part="celeste-sale-room-with-champagne-claimed" data-role="value"><title>Celeste — Sale room, with champagne (claimed): 1 Jan, 21:30–2 Jan, 00:00</title>
+<text x="411.7" y="200.97" font-size="11" fill="#000000" stroke="#1baf7a" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 21:30–2 Jan, 00:00</text>
+</g><!--Tomás: 1 Jan, 19:00--><g data-part="tomas" data-role="value"><title>Tomás: 1 Jan, 19:00</title>
+<text x="238.61" y="236.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:00</text>
+</g><!--Ingrid — Appraisal room, working (claimed): 19:00–21:20--><g data-part="ingrid-appraisal-room-working-claimed" data-role="value"><title>Ingrid — Appraisal room, working (claimed): 19:00–21:20</title>
+<text x="229" y="288.97" font-size="11" fill="#000000" stroke="#eda100" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">19:00–21:20</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="value"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="547.85" y="318.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Display case — Case open (intake) (verified): 19:05–19:20--><g data-part="display-case-case-open-intake-verified" data-role="value"><title>Display case — Case open (intake) (verified): 19:05–19:20</title>
+<text x="253.36" y="370.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">19:05–19:20</text>
+</g><!--Display case — Case open (authentication) (verified): 21:10–21:20--><g data-part="display-case-case-open-authentication-verified" data-role="value"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title>
+<text x="399.52" y="400.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:10–21:20</text>
+</g><!--Display case — Case closed, not opened (verified): 21:20–23:47--><g data-part="display-case-case-closed-not-opened-verified" data-role="value"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title>
+<text x="399.52" y="430.97" font-size="11" fill="#000000" stroke="#e87ba4" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:20–23:47</text>
+</g></g>
+</svg>

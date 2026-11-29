@@ -1,0 +1,2 @@
+asset marble
+Seamless square ground texture for a top-down RPG video game: a black and cream checkerboard marble floor, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

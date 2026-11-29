@@ -1,0 +1,2 @@
+asset face_tomas_caught
+Redraw this same character in exactly the same style, clothes and colours, head and shoulders only, but with a shocked, caught-out expression: wide eyes, raised eyebrows, mouth open, one bead of sweat on the forehead. Flat colours, bold dark outline, transparent background.

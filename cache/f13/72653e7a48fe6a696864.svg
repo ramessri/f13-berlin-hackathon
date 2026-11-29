@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 321" width="640" height="321" role="img" aria-labelledby="dv9a18e8-t dv9a18e8-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv9a18e8-t">Evidence board - Four Minutes Dark</title>
+<desc id="dv9a18e8-d">Matrix diagram: Evidence board - Four Minutes Dark. 3 rows by 3 columns. Margaux Vidal: Auctioneer and owner. Dieter Hahn: Head of security. Celeste Okafor: Collector and bidder. Tomás Reyes: Head of catering. Ingrid Solberg: Gemologist. Display case sensor log: Case unopened 21:20–23:47; nobody touched the stone during blackout.. Scale log · newest: Stone weighed 31.02 carats at 19:00 and 30.71 carats at 21:15.. Row 3, column 2: empty. Row 3, column 3: empty.</desc>
+<rect width="640" height="321" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Evidence board - Four Minutes Dark</text>
+</g>
+<!--Margaux Vidal--><g data-part="margaux-vidal"><title>Margaux Vidal</title>
+<rect x="20" y="49" width="200" height="84" fill="#ffffff"/>
+<text x="30" y="72.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Margaux Vidal</text>
+<circle cx="34" cy="88" r="1.6" fill="#000000" data-role="leader"/>
+<text x="40" y="91.97" font-size="11" fill="#000000" data-role="label">Auctioneer and owner</text>
+</g>
+<!--Dieter Hahn--><g data-part="dieter-hahn"><title>Dieter Hahn</title>
+<rect x="220" y="49" width="200" height="84" fill="#ffffff"/>
+<text x="230" y="72.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Dieter Hahn</text>
+<circle cx="234" cy="88" r="1.6" fill="#000000" data-role="leader"/>
+<text x="240" y="91.97" font-size="11" fill="#000000" data-role="label">Head of security</text>
+</g>
+<!--Celeste Okafor--><g data-part="celeste-okafor"><title>Celeste Okafor</title>
+<rect x="420" y="49" width="200" height="84" fill="#ffffff"/>
+<text x="430" y="72.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Celeste Okafor</text>
+<circle cx="434" cy="88" r="1.6" fill="#000000" data-role="leader"/>
+<text x="440" y="91.97" font-size="11" fill="#000000" data-role="label">Collector and bidder</text>
+</g>
+<!--Tomás Reyes--><g data-part="tomas-reyes"><title>Tomás Reyes</title>
+<rect x="20" y="133" width="200" height="84" fill="#ffffff"/>
+<text x="30" y="156.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Tomás Reyes</text>
+<circle cx="34" cy="172" r="1.6" fill="#000000" data-role="leader"/>
+<text x="40" y="175.97" font-size="11" fill="#000000" data-role="label">Head of catering</text>
+</g>
+<!--Ingrid Solberg--><g data-part="ingrid-solberg"><title>Ingrid Solberg</title>
+<rect x="220" y="133" width="200" height="84" fill="#ffffff"/>
+<text x="230" y="156.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Ingrid Solberg</text>
+<circle cx="234" cy="172" r="1.6" fill="#000000" data-role="leader"/>
+<text x="240" y="175.97" font-size="11" fill="#000000" data-role="label">Gemologist</text>
+</g>
+<!--Display case sensor log--><g data-part="display-case-sensor-log"><title>Display case sensor log</title>
+<rect x="420" y="133" width="200" height="84" fill="#ffffff"/>
+<text x="430" y="156.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Display case sensor log</text>
+<circle cx="434" cy="172" r="1.6" fill="#000000" data-role="leader"/>
+<text x="440" y="175.97" font-size="11" fill="#000000" data-role="label">Case unopened 21:20–23:47;</text>
+<text x="440" y="189.97" font-size="11" fill="#000000" data-role="label">nobody touched the stone durin…</text>
+</g>
+<!--Scale log · newest--><g data-part="scale-log-newest"><title>Scale log · newest</title>
+<rect x="20" y="217" width="200" height="84" fill="#ffffff"/>
+<text x="30" y="240.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Scale log · newest</text>
+<circle cx="34" cy="256" r="1.6" fill="#000000" data-role="leader"/>
+<text x="40" y="259.97" font-size="11" fill="#000000" data-role="label">Stone weighed 31.02 carats at</text>
+<text x="40" y="273.97" font-size="11" fill="#000000" data-role="label">19:00 and 30.71 carats at 21:15.</text>
+</g>
+<!--Row 3, column 2--><g data-part="cell-3-2"><title>Row 3, column 2</title>
+<rect x="220" y="217" width="200" height="84" fill="#ffffff"/>
+</g>
+<!--Row 3, column 3--><g data-part="cell-3-3"><title>Row 3, column 3</title>
+<rect x="420" y="217" width="200" height="84" fill="#ffffff"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="220" y1="49" x2="220" y2="301" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="420" y1="49" x2="420" y2="301" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="20" y1="133" x2="620" y2="133" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="20" y1="217" x2="620" y2="217" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="20" y="49" width="600" height="252" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+</svg>

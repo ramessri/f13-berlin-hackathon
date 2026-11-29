@@ -1,0 +1,2 @@
+asset lantern
+A garden lantern on a short iron post, glowing warm yellow for a top-down RPG video game, seen from a three-quarter view. Flat colours, bold dark outline, transparent background, one object only.

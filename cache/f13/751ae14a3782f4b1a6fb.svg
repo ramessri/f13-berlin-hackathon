@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 293" width="640" height="293" role="img" aria-labelledby="dv67b99d-t dv67b99d-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv67b99d-t">Evidence board - Four Minutes Dark</title>
+<desc id="dv67b99d-d">Matrix diagram: Evidence board - Four Minutes Dark. 2 rows by 3 columns; columns: Card group 1, Card group 2, Card group 3; rows: Suspects, Clue. Margaux Vidal: Auctioneer and owner, Dieter Hahn — Head of security. Celeste Okafor: Collector and bidder, Tomás Reyes — Head of catering. Ingrid Solberg: Gemologist. Display case sensor log: The display case was not opened between 21:20 and 23:47., Nobody touched the stone during the blackout.. Clue · Card group 2: empty. Clue · Card group 3: empty.</desc>
+<rect width="640" height="293" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Evidence board - Four Minutes Dark</text>
+</g>
+<!--Margaux Vidal--><g data-part="margaux-vidal"><title>Margaux Vidal</title>
+<rect x="74.23" y="71" width="181.92" height="101" fill="#ffffff"/>
+<text x="84.23" y="94.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Margaux Vidal</text>
+<circle cx="88.23" cy="110" r="1.6" fill="#000000" data-role="leader"/>
+<text x="94.23" y="113.97" font-size="11" fill="#000000" data-role="label">Auctioneer and owner</text>
+<circle cx="88.23" cy="127" r="1.6" fill="#000000" data-role="leader"/>
+<text x="94.23" y="130.97" font-size="11" fill="#000000" data-role="label">Dieter Hahn — Head of</text>
+<text x="94.23" y="144.97" font-size="11" fill="#000000" data-role="label">security</text>
+</g>
+<!--Celeste Okafor--><g data-part="celeste-okafor"><title>Celeste Okafor</title>
+<rect x="256.16" y="71" width="181.92" height="101" fill="#ffffff"/>
+<text x="266.16" y="94.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Celeste Okafor</text>
+<circle cx="270.16" cy="110" r="1.6" fill="#000000" data-role="leader"/>
+<text x="276.16" y="113.97" font-size="11" fill="#000000" data-role="label">Collector and bidder</text>
+<circle cx="270.16" cy="127" r="1.6" fill="#000000" data-role="leader"/>
+<text x="276.16" y="130.97" font-size="11" fill="#000000" data-role="label">Tomás Reyes — Head of</text>
+<text x="276.16" y="144.97" font-size="11" fill="#000000" data-role="label">catering</text>
+</g>
+<!--Ingrid Solberg--><g data-part="ingrid-solberg"><title>Ingrid Solberg</title>
+<rect x="438.08" y="71" width="181.92" height="101" fill="#ffffff"/>
+<text x="448.08" y="94.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Ingrid Solberg</text>
+<circle cx="452.08" cy="110" r="1.6" fill="#000000" data-role="leader"/>
+<text x="458.08" y="113.97" font-size="11" fill="#000000" data-role="label">Gemologist</text>
+</g>
+<!--Display case sensor log--><g data-part="display-case-sensor-log"><title>Display case sensor log</title>
+<rect x="74.23" y="172" width="181.92" height="101" fill="#f3d3d1"/>
+<text x="84.23" y="195.19" font-size="13" font-weight="500" fill="#000000" data-role="title">Display case sensor log</text>
+<circle cx="88.23" cy="211" r="1.6" fill="#000000" data-role="leader"/>
+<text x="94.23" y="214.97" font-size="11" fill="#000000" data-role="label">The display case was not</text>
+<text x="94.23" y="228.97" font-size="11" fill="#000000" data-role="label">opened between 21:20 and…</text>
+<circle cx="88.23" cy="242" r="1.6" fill="#000000" data-role="leader"/>
+<text x="94.23" y="245.97" font-size="11" fill="#000000" data-role="label">Nobody touched the stone</text>
+<text x="94.23" y="259.97" font-size="11" fill="#000000" data-role="label">during the blackout.</text>
+</g>
+<!--Clue · Card group 2--><g data-part="clue-card-group-2"><title>Clue · Card group 2</title>
+<rect x="256.16" y="172" width="181.92" height="101" fill="#ffffff"/>
+</g>
+<!--Clue · Card group 3--><g data-part="clue-card-group-3"><title>Clue · Card group 3</title>
+<rect x="438.08" y="172" width="181.92" height="101" fill="#ffffff"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="256.16" y1="71" x2="256.16" y2="273" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="438.08" y1="71" x2="438.08" y2="273" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="74.23" y1="172" x2="620" y2="172" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Display case sensor log--><g data-part="display-case-sensor-log"><title>Display case sensor log</title>
+<rect x="74.23" y="172" width="181.92" height="101" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="74.23" y="71" width="545.77" height="202" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis"><title>Columns</title>
+<text x="165.19" y="59.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Card group 1</text>
+<text x="347.12" y="59.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Card group 2</text>
+<text x="529.04" y="59.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Card group 3</text>
+</g>
+<!--Rows--><g data-part="y-axis"><title>Rows</title>
+<text x="66.23" y="125.47" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Suspects</text>
+<text x="66.23" y="226.47" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Clue</text>
+</g>
+</svg>

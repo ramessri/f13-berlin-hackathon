@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 736" width="640" height="736" role="img" aria-labelledby="dv156eec-t dv156eec-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv156eec-t">Alibi timeline - the night of the sale</title>
+<desc id="dv156eec-d">Gantt chart: Alibi timeline - the night of the sale. 16 rows: Margaux — Sale room, on the rostrum (claimed), 1 Jan, 19:30–2 Jan, 00:00; Dieter — Security office, at his post (claimed), 1 Jan, 19:00–2 Jan, 00:00; Dieter — Vault corridor (badge 23:31) (verified), 23:31–23:49; Dieter — story broken (disproved), 23:30–23:50; Celeste, 1 Jan, 19:00 (milestone); Tomás — Terrace bar, all evening (claimed), 1 Jan, 19:40–2 Jan, 00:00; Tomás — Basement corridor, smoking (verified), 20:45–20:55; Tomás — story broken (disproved), 20:45–20:55; Ingrid — Basement (badge 20:48) (verified), 20:48–20:53; Ingrid — story broken (disproved), 20:48–20:53; Ingrid — Alone with the stone (verified), 21:10–21:20; Ingrid — Bar station 3 (ice bucket) (verified), 21:20–21:26; Ingrid — On stage (80 witnesses) (verified), 23:30–23:50; Display case — Case open (intake) (verified), 19:05–19:20; Display case — Case open (authentication) (verified), 21:10–21:20; Display case — Case closed, not opened (verified), 21:20–23:47. Marked: Blackout starts (1 Jan 2000, 23:40), Blackout ends (1 Jan 2000, 23:44).</desc>
+<rect width="640" height="736" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Alibi timeline - the night of the sale</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Clock time, 19:00–00:00</text>
+</g>
+<g transform="translate(20 64)"><!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="297.2" y1="18" x2="297.2" y2="652" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="443.6" y1="18" x2="443.6" y2="652" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="590" y1="18" x2="590" y2="652" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<line x1="214" y1="18" x2="600" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="297.2" y1="14" x2="297.2" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="443.6" y1="14" x2="443.6" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="590" y1="14" x2="590" y2="18" stroke="#000000" stroke-width="1"/>
+</g><!--Lane: Dieter--><g data-part="lane-dieter"><title>Lane: Dieter</title>
+<line x1="0" y1="111" x2="600" y2="111" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: no group--><g data-part="lane-no-group"><title>Lane: no group</title>
+<line x1="0" y1="223" x2="600" y2="223" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Tomás--><g data-part="lane-tomas"><title>Lane: Tomás</title>
+<line x1="0" y1="259" x2="600" y2="259" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Ingrid--><g data-part="lane-ingrid"><title>Lane: Ingrid</title>
+<line x1="0" y1="371" x2="600" y2="371" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Display case--><g data-part="lane-display-case"><title>Lane: Display case</title>
+<line x1="0" y1="543" x2="600" y2="543" stroke="#000000" stroke-width="0.75"/>
+</g><!--Blackout starts: 1 Jan 2000, 23:40--><line x1="566.21" y1="22" x2="566.21" y2="652" stroke="#000000" stroke-width="1" data-part="marker-blackout-starts" data-role="mark"><title>Blackout starts: 1 Jan 2000, 23:40</title></line><!--Blackout ends: 1 Jan 2000, 23:44--><line x1="571.09" y1="37" x2="571.09" y2="652" stroke="#000000" stroke-width="1" data-part="marker-blackout-ends" data-role="mark"><title>Blackout ends: 1 Jan 2000, 23:44</title></line><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><rect x="260.6" y="84.5" width="329.4" height="17" fill="#6a74f2" stroke="#000000" stroke-width="1" data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="series"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title></rect><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><rect x="224" y="136.5" width="366" height="17" fill="#eb6834" stroke="#000000" stroke-width="1" data-part="dieter-security-office-at-his-post-claimed" data-role="series"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title></rect><!--Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49--><rect x="554.62" y="166.5" width="21.96" height="17" fill="#eb6834" stroke="#000000" stroke-width="1" data-part="dieter-vault-corridor-badge-23-31-verified" data-role="series"><title>Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49</title></rect><!--Dieter — story broken (disproved): 23:30–23:50--><rect x="553.4" y="196.5" width="24.4" height="17" fill="#eb6834" stroke="#000000" stroke-width="1" data-part="dieter-story-broken-disproved" data-role="series"><title>Dieter — story broken (disproved): 23:30–23:50</title></rect><!--Celeste: 1 Jan, 19:00--><path d="M224.61 232L233.61 241L224.61 250L215.61 241Z" fill="#ebebeb" stroke="#000000" stroke-width="1" stroke-linejoin="round" data-part="celeste" data-role="point"><title>Celeste: 1 Jan, 19:00</title></path><!--Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00--><rect x="272.8" y="284.5" width="317.2" height="17" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="tomas-terrace-bar-all-evening-claimed" data-role="series"><title>Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00</title></rect><!--Tomás — Basement corridor, smoking (verified): 20:45–20:55--><rect x="352.1" y="314.5" width="12.2" height="17" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="tomas-basement-corridor-smoking-verified" data-role="series"><title>Tomás — Basement corridor, smoking (verified): 20:45–20:55</title></rect><!--Tomás — story broken (disproved): 20:45–20:55--><rect x="352.1" y="344.5" width="12.2" height="17" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="tomas-story-broken-disproved" data-role="series"><title>Tomás — story broken (disproved): 20:45–20:55</title></rect><!--Ingrid — Basement (badge 20:48) (verified): 20:48–20:53--><rect x="355.76" y="396.5" width="6.1" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-basement-badge-20-48-verified" data-role="series"><title>Ingrid — Basement (badge 20:48) (verified): 20:48–20:53</title></rect><!--Ingrid — story broken (disproved): 20:48–20:53--><rect x="355.76" y="426.5" width="6.1" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-story-broken-disproved" data-role="series"><title>Ingrid — story broken (disproved): 20:48–20:53</title></rect><!--Ingrid — Alone with the stone (verified): 21:10–21:20--><rect x="382.6" y="456.5" width="12.2" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-alone-with-the-stone-verified" data-role="series"><title>Ingrid — Alone with the stone (verified): 21:10–21:20</title></rect><!--Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26--><rect x="394.8" y="486.5" width="7.32" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-bar-station-3-ice-bucket-verified" data-role="series"><title>Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26</title></rect><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><rect x="553.4" y="516.5" width="24.4" height="17" fill="#eda100" stroke="#000000" stroke-width="1" data-part="ingrid-on-stage-80-witnesses-verified" data-role="series"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title></rect><!--Display case — Case open (intake) (verified): 19:05–19:20--><rect x="230.1" y="568.5" width="18.3" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-open-intake-verified" data-role="series"><title>Display case — Case open (intake) (verified): 19:05–19:20</title></rect><!--Display case — Case open (authentication) (verified): 21:10–21:20--><rect x="382.6" y="598.5" width="12.2" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-open-authentication-verified" data-role="series"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title></rect><!--Display case — Case closed, not opened (verified): 21:20–23:47--><rect x="394.8" y="628.5" width="179.34" height="17" fill="#e87ba4" stroke="#000000" stroke-width="1" data-part="display-case-case-closed-not-opened-verified" data-role="series"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title></rect><!--Time axis--><g data-part="x-axis" data-role="tick"><title>Time axis</title>
+<text x="297.2" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">1 Jan, 20:00</text>
+<text x="443.6" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">22:00</text>
+<text x="600" y="8.36" font-size="11" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">2 Jan</text>
+</g><!--Blackout starts: 1 Jan 2000, 23:40--><g data-part="marker-blackout-starts" data-role="label"><title>Blackout starts: 1 Jan 2000, 23:40</title>
+<text x="562.21" y="30.36" font-size="11" font-weight="500" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">Blackout starts</text>
+</g><!--Lane: Margaux--><g data-part="lane-margaux" data-role="title"><title>Lane: Margaux</title>
+<text x="0" y="71" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Margaux</text>
+</g><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><g data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="tick"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="204" y="90.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Margaux — Sale room, on the rostrum</text>
+<text x="204" y="103.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Lane: Dieter--><g data-part="lane-dieter" data-role="title"><title>Lane: Dieter</title>
+<text x="0" y="123" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Dieter</text>
+</g><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="tick"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="204" y="142.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter — Security office, at his post</text>
+<text x="204" y="155.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49--><g data-part="dieter-vault-corridor-badge-23-31-verified" data-role="tick"><title>Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49</title>
+<text x="204" y="172.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter — Vault corridor (badge 23:31)</text>
+<text x="204" y="185.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Dieter — story broken (disproved): 23:30–23:50--><g data-part="dieter-story-broken-disproved" data-role="tick"><title>Dieter — story broken (disproved): 23:30–23:50</title>
+<text x="204" y="208.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter — story broken (disproved)</text>
+</g><!--Celeste: 1 Jan, 19:00--><g data-part="celeste" data-role="tick"><title>Celeste: 1 Jan, 19:00</title>
+<text x="204" y="244.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Celeste</text>
+</g><!--Lane: Tomás--><g data-part="lane-tomas" data-role="title"><title>Lane: Tomás</title>
+<text x="0" y="271" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Tomás</text>
+</g><!--Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00--><g data-part="tomas-terrace-bar-all-evening-claimed" data-role="tick"><title>Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00</title>
+<text x="204" y="290.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás — Terrace bar, all evening</text>
+<text x="204" y="303.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Tomás — Basement corridor, smoking (verified): 20:45–20:55--><g data-part="tomas-basement-corridor-smoking-verified" data-role="tick"><title>Tomás — Basement corridor, smoking (verified): 20:45–20:55</title>
+<text x="204" y="320.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás — Basement corridor, smoking</text>
+<text x="204" y="333.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Tomás — story broken (disproved): 20:45–20:55--><g data-part="tomas-story-broken-disproved" data-role="tick"><title>Tomás — story broken (disproved): 20:45–20:55</title>
+<text x="204" y="356.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás — story broken (disproved)</text>
+</g><!--Lane: Ingrid--><g data-part="lane-ingrid" data-role="title"><title>Lane: Ingrid</title>
+<text x="0" y="383" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Ingrid</text>
+</g><!--Ingrid — Basement (badge 20:48) (verified): 20:48–20:53--><g data-part="ingrid-basement-badge-20-48-verified" data-role="tick"><title>Ingrid — Basement (badge 20:48) (verified): 20:48–20:53</title>
+<text x="204" y="402.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — Basement (badge 20:48)</text>
+<text x="204" y="415.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Ingrid — story broken (disproved): 20:48–20:53--><g data-part="ingrid-story-broken-disproved" data-role="tick"><title>Ingrid — story broken (disproved): 20:48–20:53</title>
+<text x="204" y="438.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — story broken (disproved)</text>
+</g><!--Ingrid — Alone with the stone (verified): 21:10–21:20--><g data-part="ingrid-alone-with-the-stone-verified" data-role="tick"><title>Ingrid — Alone with the stone (verified): 21:10–21:20</title>
+<text x="204" y="468.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — Alone with the stone (verified)</text>
+</g><!--Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26--><g data-part="ingrid-bar-station-3-ice-bucket-verified" data-role="tick"><title>Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26</title>
+<text x="204" y="492.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — Bar station 3 (ice bucket)</text>
+<text x="204" y="505.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="tick"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="204" y="522.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — On stage (80 witnesses)</text>
+<text x="204" y="535.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Lane: Display case--><g data-part="lane-display-case" data-role="title"><title>Lane: Display case</title>
+<text x="0" y="555" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Display case</text>
+</g><!--Display case — Case open (intake) (verified): 19:05–19:20--><g data-part="display-case-case-open-intake-verified" data-role="tick"><title>Display case — Case open (intake) (verified): 19:05–19:20</title>
+<text x="204" y="574.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case open (intake)</text>
+<text x="204" y="587.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Display case — Case open (authentication) (verified): 21:10–21:20--><g data-part="display-case-case-open-authentication-verified" data-role="tick"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title>
+<text x="204" y="604.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case open</text>
+<text x="204" y="617.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(authentication) (verified)</text>
+</g><!--Display case — Case closed, not opened (verified): 21:20–23:47--><g data-part="display-case-case-closed-not-opened-verified" data-role="tick"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title>
+<text x="204" y="634.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Case closed, not opened</text>
+<text x="204" y="647.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00--><g data-part="margaux-sale-room-on-the-rostrum-claimed" data-role="value"><title>Margaux — Sale room, on the rostrum (claimed): 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="265.6" y="96.97" font-size="11" fill="#000000" stroke="#6a74f2" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:30–2 Jan, 00:00</text>
+</g><!--Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="value"><title>Dieter — Security office, at his post (claimed): 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="229" y="148.97" font-size="11" fill="#000000" stroke="#eb6834" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:00–2 Jan, 00:00</text>
+</g><!--Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49--><g data-part="dieter-vault-corridor-badge-23-31-verified" data-role="value"><title>Dieter — Vault corridor (badge 23:31) (verified): 23:31–23:49</title>
+<text x="549.62" y="178.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:31–23:49</text>
+</g><!--Dieter — story broken (disproved): 23:30–23:50--><g data-part="dieter-story-broken-disproved" data-role="value"><title>Dieter — story broken (disproved): 23:30–23:50</title>
+<text x="548.4" y="208.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Celeste: 1 Jan, 19:00--><g data-part="celeste" data-role="value"><title>Celeste: 1 Jan, 19:00</title>
+<text x="238.61" y="244.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:00</text>
+</g><!--Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00--><g data-part="tomas-terrace-bar-all-evening-claimed" data-role="value"><title>Tomás — Terrace bar, all evening (claimed): 1 Jan, 19:40–2 Jan, 00:00</title>
+<text x="277.8" y="296.97" font-size="11" fill="#000000" stroke="#1baf7a" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:40–2 Jan, 00:00</text>
+</g><!--Tomás — Basement corridor, smoking (verified): 20:45–20:55--><g data-part="tomas-basement-corridor-smoking-verified" data-role="value"><title>Tomás — Basement corridor, smoking (verified): 20:45–20:55</title>
+<text x="369.3" y="326.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:45–20:55</text>
+</g><!--Tomás — story broken (disproved): 20:45–20:55--><g data-part="tomas-story-broken-disproved" data-role="value"><title>Tomás — story broken (disproved): 20:45–20:55</title>
+<text x="369.3" y="356.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:45–20:55</text>
+</g><!--Ingrid — Basement (badge 20:48) (verified): 20:48–20:53--><g data-part="ingrid-basement-badge-20-48-verified" data-role="value"><title>Ingrid — Basement (badge 20:48) (verified): 20:48–20:53</title>
+<text x="366.86" y="408.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:48–20:53</text>
+</g><!--Ingrid — story broken (disproved): 20:48–20:53--><g data-part="ingrid-story-broken-disproved" data-role="value"><title>Ingrid — story broken (disproved): 20:48–20:53</title>
+<text x="366.86" y="438.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:48–20:53</text>
+</g><!--Ingrid — Alone with the stone (verified): 21:10–21:20--><g data-part="ingrid-alone-with-the-stone-verified" data-role="value"><title>Ingrid — Alone with the stone (verified): 21:10–21:20</title>
+<text x="399.8" y="468.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:10–21:20</text>
+</g><!--Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26--><g data-part="ingrid-bar-station-3-ice-bucket-verified" data-role="value"><title>Ingrid — Bar station 3 (ice bucket) (verified): 21:20–21:26</title>
+<text x="407.12" y="498.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:20–21:26</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="value"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="548.4" y="528.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Display case — Case open (intake) (verified): 19:05–19:20--><g data-part="display-case-case-open-intake-verified" data-role="value"><title>Display case — Case open (intake) (verified): 19:05–19:20</title>
+<text x="253.4" y="580.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">19:05–19:20</text>
+</g><!--Display case — Case open (authentication) (verified): 21:10–21:20--><g data-part="display-case-case-open-authentication-verified" data-role="value"><title>Display case — Case open (authentication) (verified): 21:10–21:20</title>
+<text x="399.8" y="610.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:10–21:20</text>
+</g><!--Display case — Case closed, not opened (verified): 21:20–23:47--><g data-part="display-case-case-closed-not-opened-verified" data-role="value"><title>Display case — Case closed, not opened (verified): 21:20–23:47</title>
+<text x="399.8" y="640.97" font-size="11" fill="#000000" stroke="#e87ba4" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">21:20–23:47</text>
+</g></g>
+</svg>

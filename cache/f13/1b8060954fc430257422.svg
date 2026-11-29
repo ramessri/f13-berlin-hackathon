@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 297" width="640" height="297" role="img" aria-labelledby="dveb0c9f-t dveb0c9f-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dveb0c9f-t">Alibi timeline - the night of the sale</title>
+<desc id="dveb0c9f-d">Gantt chart: Alibi timeline - the night of the sale. 6 rows: Margaux, Minute after 19:00 0; Dieter, Minute after 19:00 0; Celeste, Minute after 19:00 150–300; Tomás, Minute after 19:00 40–300; Ingrid, Minute after 19:00 270–290; Display case, Minute after 19:00 0.</desc>
+<rect width="640" height="297" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Alibi timeline - the night of the sale</text>
+</g>
+<g transform="translate(20 49)"><!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="112.9" y1="18" x2="112.9" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="144.6" y1="18" x2="144.6" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="176.3" y1="18" x2="176.3" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="208" y1="18" x2="208" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="239.7" y1="18" x2="239.7" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="271.4" y1="18" x2="271.4" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="303.1" y1="18" x2="303.1" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="334.8" y1="18" x2="334.8" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="366.51" y1="18" x2="366.51" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="398.21" y1="18" x2="398.21" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="429.91" y1="18" x2="429.91" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="461.61" y1="18" x2="461.61" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="493.31" y1="18" x2="493.31" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="525.01" y1="18" x2="525.01" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="556.71" y1="18" x2="556.71" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="588.41" y1="18" x2="588.41" y2="228" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<line x1="102.9" y1="18" x2="600" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="112.9" y1="14" x2="112.9" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="144.6" y1="14" x2="144.6" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="176.3" y1="14" x2="176.3" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="208" y1="14" x2="208" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="239.7" y1="14" x2="239.7" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="271.4" y1="14" x2="271.4" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="303.1" y1="14" x2="303.1" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="334.8" y1="14" x2="334.8" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="366.51" y1="14" x2="366.51" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="398.21" y1="14" x2="398.21" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="429.91" y1="14" x2="429.91" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="461.61" y1="14" x2="461.61" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="493.31" y1="14" x2="493.31" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="525.01" y1="14" x2="525.01" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="556.71" y1="14" x2="556.71" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="588.41" y1="14" x2="588.41" y2="18" stroke="#000000" stroke-width="1"/>
+</g><!--Lane: Claimed--><g data-part="lane-claimed"><title>Lane: Claimed</title>
+<line x1="0" y1="77" x2="600" y2="77" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Verified--><g data-part="lane-verified"><title>Lane: Verified</title>
+<line x1="0" y1="151" x2="600" y2="151" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: no group--><g data-part="lane-no-group"><title>Lane: no group</title>
+<line x1="0" y1="199" x2="600" y2="199" stroke="#000000" stroke-width="0.75"/>
+</g><!--Margaux: Minute after 19:00 0--><rect x="112.9" y="27.5" width="3" height="15" fill="#ebebeb" stroke="#000000" stroke-width="1" data-part="margaux" data-role="series"><title>Margaux: Minute after 19:00 0</title></rect><!--Dieter: Minute after 19:00 0--><rect x="112.9" y="53.5" width="3" height="15" fill="#ebebeb" stroke="#000000" stroke-width="1" data-part="dieter" data-role="series"><title>Dieter: Minute after 19:00 0</title></rect><!--Celeste: Minute after 19:00 150–300--><rect x="350.65" y="101.5" width="239.35" height="15" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="celeste" data-role="series"><title>Celeste: Minute after 19:00 150–300</title></rect><!--Tomás: Minute after 19:00 40–300--><rect x="176.3" y="127.5" width="413.7" height="15" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="tomas" data-role="series"><title>Tomás: Minute after 19:00 40–300</title></rect><!--Ingrid: Minute after 19:00 270–290--><rect x="540.86" y="175.5" width="33.29" height="15" fill="#ffffff" stroke="#000000" stroke-width="1" data-part="ingrid" data-role="series"><title>Ingrid: Minute after 19:00 270–290</title></rect><!--Display case: Minute after 19:00 0--><rect x="112.9" y="207.5" width="3" height="15" fill="#ebebeb" stroke="#000000" stroke-width="1" data-part="display-case" data-role="series"><title>Display case: Minute after 19:00 0</title></rect><!--Time axis--><g data-part="x-axis"><title>Time axis</title>
+<text x="92.9" y="8.36" font-size="11" fill="#000000" text-anchor="end" data-role="axis-title">Minute after 19:00</text>
+<text x="113.69" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">0</text>
+<text x="145.39" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">20</text>
+<text x="177.09" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">40</text>
+<text x="208.79" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">60</text>
+<text x="240.49" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">80</text>
+<text x="272.19" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">100</text>
+<text x="303.9" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">120</text>
+<text x="335.6" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">140</text>
+<text x="367.3" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">160</text>
+<text x="399" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">180</text>
+<text x="430.7" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">200</text>
+<text x="462.4" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">220</text>
+<text x="494.1" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">240</text>
+<text x="525.8" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">260</text>
+<text x="557.51" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">280</text>
+<text x="589.21" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">300</text>
+</g><!--Margaux: Minute after 19:00 0--><g data-part="margaux" data-role="tick"><title>Margaux: Minute after 19:00 0</title>
+<text x="92.9" y="38.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Margaux</text>
+</g><!--Dieter: Minute after 19:00 0--><g data-part="dieter" data-role="tick"><title>Dieter: Minute after 19:00 0</title>
+<text x="92.9" y="64.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter</text>
+</g><!--Lane: Claimed--><g data-part="lane-claimed" data-role="title"><title>Lane: Claimed</title>
+<text x="0" y="89" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Claimed</text>
+</g><!--Celeste: Minute after 19:00 150–300--><g data-part="celeste" data-role="tick"><title>Celeste: Minute after 19:00 150–300</title>
+<text x="92.9" y="112.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Celeste</text>
+</g><!--Tomás: Minute after 19:00 40–300--><g data-part="tomas" data-role="tick"><title>Tomás: Minute after 19:00 40–300</title>
+<text x="92.9" y="138.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás</text>
+</g><!--Lane: Verified--><g data-part="lane-verified" data-role="title"><title>Lane: Verified</title>
+<text x="0" y="163" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Verified</text>
+</g><!--Ingrid: Minute after 19:00 270–290--><g data-part="ingrid" data-role="tick"><title>Ingrid: Minute after 19:00 270–290</title>
+<text x="92.9" y="186.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid</text>
+</g><!--Display case: Minute after 19:00 0--><g data-part="display-case" data-role="tick"><title>Display case: Minute after 19:00 0</title>
+<text x="92.9" y="218.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case</text>
+</g><!--Margaux: Minute after 19:00 0--><g data-part="margaux" data-role="value"><title>Margaux: Minute after 19:00 0</title>
+<text x="120.9" y="38.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 0</text>
+</g><!--Dieter: Minute after 19:00 0--><g data-part="dieter" data-role="value"><title>Dieter: Minute after 19:00 0</title>
+<text x="120.9" y="64.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 0</text>
+</g><!--Celeste: Minute after 19:00 150–300--><g data-part="celeste" data-role="value"><title>Celeste: Minute after 19:00 150–300</title>
+<text x="355.65" y="112.97" font-size="11" fill="#000000" stroke="#ffcf22" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 150–300</text>
+</g><!--Tomás: Minute after 19:00 40–300--><g data-part="tomas" data-role="value"><title>Tomás: Minute after 19:00 40–300</title>
+<text x="181.3" y="138.97" font-size="11" fill="#000000" stroke="#ffcf22" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 40–300</text>
+</g><!--Ingrid: Minute after 19:00 270–290--><g data-part="ingrid" data-role="value"><title>Ingrid: Minute after 19:00 270–290</title>
+<text x="535.86" y="186.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 270–290</text>
+</g><!--Display case: Minute after 19:00 0--><g data-part="display-case" data-role="value"><title>Display case: Minute after 19:00 0</title>
+<text x="120.9" y="218.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">Minute after 19:00 0</text>
+</g></g>
+</svg>

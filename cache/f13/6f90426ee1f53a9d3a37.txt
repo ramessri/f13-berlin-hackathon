@@ -1,0 +1,2 @@
+asset brick
+Seamless square ground texture for a top-down RPG video game: old red bricks laid in rows, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

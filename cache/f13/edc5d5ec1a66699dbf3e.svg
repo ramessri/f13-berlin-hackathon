@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 354" width="640" height="354" role="img" aria-labelledby="dv12ec99-t dv12ec99-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dv12ec99-t">Alibi timeline - the night of the sale</title>
+<desc id="dv12ec99-d">Gantt chart: Alibi timeline - the night of the sale. 7 rows: On stage (80 witnesses) — verified, 23:30–23:50; Basement (badge 20:48) — verified, 20:48–20:53; story broken — disproved, 20:48–20:53; Sale room, on the rostrum — claimed, 1 Jan, 19:30–2 Jan, 00:00; Vault corridor (badge 23:31) — verified, 23:31–23:49; story broken — disproved, 23:30–23:50; Security office, at his post — claimed, 1 Jan, 19:00–2 Jan, 00:00.</desc>
+<rect width="640" height="354" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Alibi timeline - the night of the sale</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Clock time, 19:00–00:00</text>
+</g>
+<g transform="translate(20 64)"><!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="287.89" y1="18" x2="287.89" y2="270" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="438.94" y1="18" x2="438.94" y2="270" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="590" y1="18" x2="590" y2="270" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<line x1="202.36" y1="18" x2="600" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="287.89" y1="14" x2="287.89" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="438.94" y1="14" x2="438.94" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="590" y1="14" x2="590" y2="18" stroke="#000000" stroke-width="1"/>
+</g><!--Lane: Margaux--><g data-part="lane-margaux"><title>Lane: Margaux</title>
+<line x1="0" y1="125" x2="600" y2="125" stroke="#000000" stroke-width="0.75"/>
+</g><!--Lane: Dieter--><g data-part="lane-dieter"><title>Lane: Dieter</title>
+<line x1="0" y1="173" x2="600" y2="173" stroke="#000000" stroke-width="0.75"/>
+</g><!--On stage (80 witnesses) — verified: 23:30–23:50--><rect x="552.24" y="49.5" width="25.18" height="15" fill="#6a74f2" stroke="#000000" stroke-width="1" data-part="on-stage-80-witnesses-verified" data-role="series"><title>On stage (80 witnesses) — verified: 23:30–23:50</title></rect><!--Basement (badge 20:48) — verified: 20:48–20:53--><rect x="348.31" y="75.5" width="6.29" height="15" fill="#6a74f2" stroke="#000000" stroke-width="1" data-part="basement-badge-20-48-verified" data-role="series"><title>Basement (badge 20:48) — verified: 20:48–20:53</title></rect><!--story broken — disproved: 20:48–20:53--><rect x="348.31" y="101.5" width="6.29" height="15" fill="#6a74f2" stroke="#000000" stroke-width="1" data-part="story-broken-disproved" data-role="series"><title>story broken — disproved: 20:48–20:53</title></rect><!--Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00--><rect x="250.12" y="149.5" width="339.88" height="15" fill="#eb6834" stroke="#000000" stroke-width="1" data-part="sale-room-on-the-rostrum-claimed" data-role="series"><title>Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00</title></rect><!--Vault corridor (badge 23:31) — verified: 23:31–23:49--><rect x="553.49" y="197.5" width="22.66" height="15" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="vault-corridor-badge-23-31-verified" data-role="series"><title>Vault corridor (badge 23:31) — verified: 23:31–23:49</title></rect><!--story broken — disproved: 23:30–23:50--><rect x="552.24" y="223.5" width="25.18" height="15" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="story-broken-disproved-2" data-role="series"><title>story broken — disproved: 23:30–23:50</title></rect><!--Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00--><rect x="212.36" y="249.5" width="377.64" height="15" fill="#1baf7a" stroke="#000000" stroke-width="1" data-part="security-office-at-his-post-claimed" data-role="series"><title>Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00</title></rect><!--Time axis--><g data-part="x-axis" data-role="tick"><title>Time axis</title>
+<text x="287.89" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">1 Jan, 20:00</text>
+<text x="438.94" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">22:00</text>
+<text x="600" y="8.36" font-size="11" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">2 Jan</text>
+</g><!--Lane: Ingrid--><g data-part="lane-ingrid" data-role="title"><title>Lane: Ingrid</title>
+<text x="0" y="37" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Ingrid</text>
+</g><!--On stage (80 witnesses) — verified: 23:30–23:50--><g data-part="on-stage-80-witnesses-verified" data-role="tick"><title>On stage (80 witnesses) — verified: 23:30–23:50</title>
+<text x="192.36" y="60.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">On stage (80 witnesses) — verified</text>
+</g><!--Basement (badge 20:48) — verified: 20:48–20:53--><g data-part="basement-badge-20-48-verified" data-role="tick"><title>Basement (badge 20:48) — verified: 20:48–20:53</title>
+<text x="192.36" y="86.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Basement (badge 20:48) — verified</text>
+</g><!--story broken — disproved: 20:48–20:53--><g data-part="story-broken-disproved" data-role="tick"><title>story broken — disproved: 20:48–20:53</title>
+<text x="192.36" y="112.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">story broken — disproved</text>
+</g><!--Lane: Margaux--><g data-part="lane-margaux" data-role="title"><title>Lane: Margaux</title>
+<text x="0" y="137" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Margaux</text>
+</g><!--Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00--><g data-part="sale-room-on-the-rostrum-claimed" data-role="tick"><title>Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="192.36" y="160.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Sale room, on the rostrum — claimed</text>
+</g><!--Lane: Dieter--><g data-part="lane-dieter" data-role="title"><title>Lane: Dieter</title>
+<text x="0" y="185" font-size="11" font-weight="500" fill="#000000" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="title">Dieter</text>
+</g><!--Vault corridor (badge 23:31) — verified: 23:31–23:49--><g data-part="vault-corridor-badge-23-31-verified" data-role="tick"><title>Vault corridor (badge 23:31) — verified: 23:31–23:49</title>
+<text x="192.36" y="208.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Vault corridor (badge 23:31) — verified</text>
+</g><!--story broken — disproved: 23:30–23:50--><g data-part="story-broken-disproved-2" data-role="tick"><title>story broken — disproved: 23:30–23:50</title>
+<text x="192.36" y="234.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">story broken — disproved</text>
+</g><!--Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00--><g data-part="security-office-at-his-post-claimed" data-role="tick"><title>Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="192.36" y="260.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Security office, at his post — claimed</text>
+</g><!--On stage (80 witnesses) — verified: 23:30–23:50--><g data-part="on-stage-80-witnesses-verified" data-role="value"><title>On stage (80 witnesses) — verified: 23:30–23:50</title>
+<text x="547.24" y="60.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Basement (badge 20:48) — verified: 20:48–20:53--><g data-part="basement-badge-20-48-verified" data-role="value"><title>Basement (badge 20:48) — verified: 20:48–20:53</title>
+<text x="359.6" y="86.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:48–20:53</text>
+</g><!--story broken — disproved: 20:48–20:53--><g data-part="story-broken-disproved" data-role="value"><title>story broken — disproved: 20:48–20:53</title>
+<text x="359.6" y="112.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">20:48–20:53</text>
+</g><!--Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00--><g data-part="sale-room-on-the-rostrum-claimed" data-role="value"><title>Sale room, on the rostrum — claimed: 1 Jan, 19:30–2 Jan, 00:00</title>
+<text x="255.12" y="160.97" font-size="11" fill="#000000" stroke="#eb6834" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:30–2 Jan, 00:00</text>
+</g><!--Vault corridor (badge 23:31) — verified: 23:31–23:49--><g data-part="vault-corridor-badge-23-31-verified" data-role="value"><title>Vault corridor (badge 23:31) — verified: 23:31–23:49</title>
+<text x="548.49" y="208.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:31–23:49</text>
+</g><!--story broken — disproved: 23:30–23:50--><g data-part="story-broken-disproved-2" data-role="value"><title>story broken — disproved: 23:30–23:50</title>
+<text x="547.24" y="234.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00--><g data-part="security-office-at-his-post-claimed" data-role="value"><title>Security office, at his post — claimed: 1 Jan, 19:00–2 Jan, 00:00</title>
+<text x="217.36" y="260.97" font-size="11" fill="#000000" stroke="#1baf7a" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">1 Jan, 19:00–2 Jan, 00:00</text>
+</g></g>
+</svg>

@@ -1,0 +1,2 @@
+asset wood
+Seamless square ground texture for a top-down RPG video game: warm brown wooden floorboards with dark seams, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

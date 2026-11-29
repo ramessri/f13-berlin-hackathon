@@ -1,0 +1,7 @@
+.env
+node_modules/
+dist/
+saves/
+cache/tts/
+cache/png/
+.DS_Store

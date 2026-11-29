@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 418" width="640" height="418" role="img" aria-labelledby="dvecd9a2-t dvecd9a2-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvecd9a2-t">Replica analysis: the Halcyon compared with the stone found in display case 41</title>
+<desc id="dvecd9a2-d">Matrix diagram: Replica analysis: the Halcyon compared with the stone found in display case 41. 3 rows by 2 columns; columns: Halcyon (pre-sale report), Stone in case 41; rows: Length · Width, Depth · Weight, Material. Length · Width · Halcyon (pre-sale report): Length: 18.42 mm, Width: 15.87 mm. Length · Width · Stone in case 41: Length: 18.42 mm, Width: 15.87 mm. Depth · Weight · Halcyon (pre-sale report): Depth: 10.11 mm, Weight: 31.02 ct. Depth · Weight · Stone in case 41: Depth: 10.11 mm, Weight: 30.71 ct. Material · Halcyon (pre-sale report): Type IIb diamond. Material · Stone in case 41: Glass-ceramic.</desc>
+<rect width="640" height="418" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Replica analysis: the Halcyon compared with the stone found in display case 41</text>
+</g>
+<!--Length · Width · Halcyon (pre-sale report)--><g data-part="length-width-halcyon-pre-sale-report"><title>Length · Width · Halcyon (pre-sale report)</title>
+<rect x="102.24" y="71" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="116.24" cy="88" r="1.6" fill="#000000" data-role="leader"/>
+<text x="122.24" y="91.97" font-size="11" fill="#000000" data-role="label">Length: 18.42 mm</text>
+<circle cx="116.24" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="122.24" y="108.97" font-size="11" fill="#000000" data-role="label">Width: 15.87 mm</text>
+</g>
+<!--Length · Width · Stone in case 41--><g data-part="length-width-stone-in-case-41"><title>Length · Width · Stone in case 41</title>
+<rect x="361.12" y="71" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="375.12" cy="88" r="1.6" fill="#000000" data-role="leader"/>
+<text x="381.12" y="91.97" font-size="11" fill="#000000" data-role="label">Length: 18.42 mm</text>
+<circle cx="375.12" cy="105" r="1.6" fill="#000000" data-role="leader"/>
+<text x="381.12" y="108.97" font-size="11" fill="#000000" data-role="label">Width: 15.87 mm</text>
+</g>
+<!--Depth · Weight · Halcyon (pre-sale report)--><g data-part="depth-weight-halcyon-pre-sale-report"><title>Depth · Weight · Halcyon (pre-sale report)</title>
+<rect x="102.24" y="179.73" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="116.24" cy="196.73" r="1.6" fill="#000000" data-role="leader"/>
+<text x="122.24" y="200.7" font-size="11" fill="#000000" data-role="label">Depth: 10.11 mm</text>
+<circle cx="116.24" cy="213.73" r="1.6" fill="#000000" data-role="leader"/>
+<text x="122.24" y="217.7" font-size="11" fill="#000000" data-role="label">Weight: 31.02 ct</text>
+</g>
+<!--Depth · Weight · Stone in case 41--><g data-part="depth-weight-stone-in-case-41"><title>Depth · Weight · Stone in case 41</title>
+<rect x="361.12" y="179.73" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="375.12" cy="196.73" r="1.6" fill="#000000" data-role="leader"/>
+<text x="381.12" y="200.7" font-size="11" fill="#000000" data-role="label">Depth: 10.11 mm</text>
+<circle cx="375.12" cy="213.73" r="1.6" fill="#000000" data-role="leader"/>
+<text x="381.12" y="217.7" font-size="11" fill="#000000" data-role="label">Weight: 30.71 ct</text>
+</g>
+<!--Material · Halcyon (pre-sale report)--><g data-part="material-halcyon-pre-sale-report"><title>Material · Halcyon (pre-sale report)</title>
+<rect x="102.24" y="288.46" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="116.24" cy="305.46" r="1.6" fill="#000000" data-role="leader"/>
+<text x="122.24" y="309.43" font-size="11" fill="#000000" data-role="label">Type IIb diamond</text>
+</g>
+<!--Material · Stone in case 41--><g data-part="material-stone-in-case-41"><title>Material · Stone in case 41</title>
+<rect x="361.12" y="288.46" width="258.88" height="108.73" fill="#ffffff"/>
+<circle cx="375.12" cy="305.46" r="1.6" fill="#000000" data-role="leader"/>
+<text x="381.12" y="309.43" font-size="11" fill="#000000" data-role="label">Glass-ceramic</text>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="361.12" y1="71" x2="361.12" y2="397.19" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="102.24" y1="179.73" x2="620" y2="179.73" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="102.24" y1="288.46" x2="620" y2="288.46" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g>
+<!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<rect x="102.24" y="71" width="517.76" height="326.19" fill="none" stroke="#000000" stroke-width="1.5"/>
+</g>
+<!--Columns--><g data-part="x-axis"><title>Columns</title>
+<text x="231.68" y="59.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Halcyon (pre-sale report)</text>
+<text x="490.56" y="59.97" font-size="11" font-weight="500" fill="#000000" text-anchor="middle" data-role="tick">Stone in case 41</text>
+</g>
+<!--Rows--><g data-part="y-axis"><title>Rows</title>
+<text x="94.24" y="129.33" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Length · Width</text>
+<text x="94.24" y="238.06" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Depth · Weight</text>
+<text x="94.24" y="346.79" font-size="11" font-weight="500" fill="#000000" text-anchor="end" data-role="tick">Material</text>
+</g>
+</svg>

@@ -1,0 +1,2 @@
+asset dirt
+Seamless square ground texture for a top-down RPG video game: a warm brown dirt path with a few small pebbles, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

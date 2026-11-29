@@ -1,0 +1,1556 @@
+{
+  "case": "four-minutes-dark",
+  "title": "Four Minutes Dark",
+  "solution": {
+    "who": "ingrid",
+    "when": "21:15",
+    "how": "Ingrid Solberg swapped the Halcyon for a replica while she was alone with it for final authentication at about 21:15, two and a half hours before the blackout. She hid the real stone in an ice bucket at bar station 3 and staged the 23:40 blackout with a plug-in timer on the basement fuse cabinet, so that she would be on stage in front of eighty people when everyone assumed the theft happened.",
+    "wrong_theory": "The stone was swapped during the four-minute blackout between 23:40 and 23:44."
+  },
+  "clock": {
+    "start": "00:30",
+    "end": "06:00",
+    "costs": {
+      "ask": 10,
+      "present": 10,
+      "search": 20,
+      "hint": 15
+    },
+    "minutes_per_action_dot": 13.2
+  },
+  "briefing": [
+    "Evening, boss. Maison Verreaux, the winter sale. Lot forty-one is the Halcyon: thirty-one carats, blue, and insured by us for more than I will earn in nine lifetimes.",
+    "It was real at intake, seven o'clock. At twenty to midnight the lights failed for four minutes. At thirteen minutes to midnight the auctioneer lifted the stone for the room, and it was glass.",
+    "Five people had access to the stone or to the building. Margaux Vidal, the owner. Dieter Hahn, security. Celeste Okafor, a collector. Tomás Reyes, catering. And Ingrid Solberg, the gemologist.",
+    "The doors are sealed until six. After that, everyone goes home. Walk up to someone, hold Space, and ask. Call me if you get stuck."
+  ],
+  "clues": [
+    {
+      "id": "c1_sensor_log",
+      "n": 1,
+      "name": "Display case sensor log",
+      "type": "document",
+      "chart": true,
+      "proof": true,
+      "shows": "The display case was not opened between 21:20 and 23:47. Nobody touched the stone during the blackout.",
+      "strings": []
+    },
+    {
+      "id": "c2_scale_log",
+      "n": 2,
+      "name": "Scale log",
+      "type": "document",
+      "chart": true,
+      "proof": true,
+      "shows": "The stone weighed 31.02 carats at 19:00 and 30.71 carats at 21:15.",
+      "strings": []
+    },
+    {
+      "id": "c3_fuse_timer",
+      "n": 3,
+      "name": "Fuse timer",
+      "type": "object",
+      "proof": true,
+      "shows": "A plug-in timer on the basement fuse cabinet, set for 23:40, four minutes. The blackout was set in advance.",
+      "strings": []
+    },
+    {
+      "id": "c4_receipt",
+      "n": 4,
+      "name": "Hardware receipt",
+      "type": "document",
+      "proof": true,
+      "shows": "Found in Ingrid Solberg's coat: she bought a plug-in timer switch three days ago.",
+      "strings": [
+        {
+          "to": "ingrid",
+          "colour": "red"
+        }
+      ]
+    },
+    {
+      "id": "c5_tomas_sighting",
+      "n": 5,
+      "name": "Tomás's sighting",
+      "type": "statement",
+      "proof": true,
+      "shows": "Tomás saw Ingrid leave the fuse room in the basement at 20:50.",
+      "strings": [
+        {
+          "to": "tomas",
+          "colour": "brass"
+        },
+        {
+          "to": "ingrid",
+          "colour": "red"
+        }
+      ]
+    },
+    {
+      "id": "c6_door_log",
+      "n": 6,
+      "name": "Door access log",
+      "type": "document",
+      "chart": true,
+      "proof": false,
+      "shows": "Ingrid's badge opened the basement at 20:48. Dieter's badge opened the vault corridor at 23:31.",
+      "strings": [
+        {
+          "to": "dieter",
+          "colour": "red"
+        },
+        {
+          "to": "ingrid",
+          "colour": "red"
+        }
+      ]
+    },
+    {
+      "id": "c7_dieter_absence",
+      "n": 7,
+      "name": "Dieter's absence",
+      "type": "statement",
+      "proof": false,
+      "shows": "Dieter left his post from 23:30 to 23:50 and took a bribe from Celeste. It clears him of the theft.",
+      "strings": [
+        {
+          "to": "dieter",
+          "colour": "red"
+        },
+        {
+          "to": "celeste",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c8_celeste_viewing",
+      "n": 8,
+      "name": "Celeste's private viewing",
+      "type": "statement",
+      "proof": false,
+      "shows": "Celeste was in the vault corridor during the blackout. She thought the stone looked dull at 22:00.",
+      "strings": [
+        {
+          "to": "celeste",
+          "colour": "red"
+        },
+        {
+          "to": "dieter",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c9_ingrid_debts",
+      "n": 9,
+      "name": "Ingrid's debts",
+      "type": "document",
+      "proof": false,
+      "shows": "Ingrid's Antwerp laboratory went into liquidation. She owes its creditors €412,000. A motive.",
+      "strings": [
+        {
+          "to": "ingrid",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c10_insurance",
+      "n": 10,
+      "name": "Insurance valuation",
+      "type": "document",
+      "proof": false,
+      "shows": "The Halcyon is insured for €14.5 million against an €11 million estimate, and the house is close to bankrupt. Margaux has a motive.",
+      "strings": [
+        {
+          "to": "margaux",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c11_replica_analysis",
+      "n": 11,
+      "name": "Replica analysis",
+      "type": "document",
+      "proof": true,
+      "shows": "The fake is cut to the Halcyon's exact measurements, which only the appraiser's pre-sale report held.",
+      "strings": [
+        {
+          "to": "ingrid",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c12_ice_bucket",
+      "n": 12,
+      "name": "The ice bucket",
+      "type": "object",
+      "proof": true,
+      "shows": "The real Halcyon, at the bottom of the ice bucket Ingrid ordered at bar station 3.",
+      "strings": [
+        {
+          "to": "ingrid",
+          "colour": "red"
+        },
+        {
+          "to": "tomas",
+          "colour": "brass"
+        }
+      ]
+    },
+    {
+      "id": "c13_wet_glove",
+      "n": 13,
+      "name": "Wet evening glove",
+      "type": "object",
+      "proof": false,
+      "shows": "A soaked evening glove in the appraisal room bin. Someone has just had a hand in ice water.",
+      "strings": [
+        {
+          "to": "ingrid",
+          "colour": "red"
+        }
+      ]
+    }
+  ],
+  "documents": {
+    "c1_sensor_log": {
+      "prompt": "Create a Gantt chart titled \"Display case 41 - sensor log (Maison Verreaux Security)\". X axis: clock time from 19:00 to 00:00 with a tick every 30 minutes, labelled as clock times. Two rows: OPEN and CLOSED. Bars: OPEN 19:05 to 19:20; CLOSED 19:20 to 21:10; OPEN 21:10 to 21:20; CLOSED 21:20 to 23:47; OPEN 23:47 to 00:00. Add a shaded vertical band from 23:40 to 23:44 labelled \"power loss\". Caption under the chart: \"Sensor on battery backup. No interruption recorded.\"",
+      "lines": [
+        "MAISON VERREAUX SECURITY",
+        "Display case 41 - sensor log",
+        "19:05-19:20  OPEN   (intake)",
+        "19:20-21:10  CLOSED",
+        "21:10-21:20  OPEN   (authentication)",
+        "21:20-23:47  CLOSED",
+        "23:40-23:44  power loss - sensor on battery, no interruption",
+        "23:47        OPEN   (lot lifted for the room)"
+      ]
+    },
+    "c2_scale_log": {
+      "prompt": "Create a bar chart titled \"Precision scale - automatic log, Lot 41 Halcyon (Maison Verreaux appraisal room)\". Two bars: \"19:00 intake\" 31.02 carats; \"21:15 final authentication\" 30.71 carats. Y axis in carats from 30.50 to 31.10. Write each value on its bar. Annotate the gap between the bars: \"-0.31 ct\". Caption under the chart: \"Operator: I. Solberg. Readings are recorded automatically and cannot be edited.\"",
+      "lines": [
+        "MAISON VERREAUX - APPRAISAL ROOM",
+        "Precision scale - automatic log, Lot 41 Halcyon",
+        "19:00   31.02 ct   I. Solberg (intake)",
+        "21:15   30.71 ct   I. Solberg (final authentication)",
+        "Difference: -0.31 ct",
+        "Readings are recorded automatically and cannot be edited."
+      ]
+    },
+    "c6_door_log": {
+      "prompt": "Create a table titled \"Door access log - badge swipes (Maison Verreaux Security)\" with columns Time, Badge holder, Door and exactly these fifteen rows in this order: 18:52, D. Hahn, Security office; 18:58, I. Solberg, Appraisal room; 19:02, M. Vidal, Appraisal room; 19:24, M. Vidal, Sale room; 19:40, T. Reyes, Terrace service door; 20:15, T. Reyes, Kitchen; 20:48, I. Solberg, Basement; 20:53, I. Solberg, Appraisal room; 21:08, I. Solberg, Appraisal room; 21:22, M. Vidal, Sale room; 21:26, I. Solberg, Terrace service door; 21:58, D. Hahn, Sale room; 22:12, D. Hahn, Security office; 23:31, D. Hahn, Vault corridor; 23:49, D. Hahn, Security office. Highlight the rows 20:48 and 23:31.",
+      "lines": [
+        "MAISON VERREAUX SECURITY",
+        "Door access log - badge swipes",
+        "18:52  D. Hahn      Security office",
+        "18:58  I. Solberg   Appraisal room",
+        "19:02  M. Vidal     Appraisal room",
+        "19:24  M. Vidal     Sale room",
+        "19:40  T. Reyes     Terrace service door",
+        "20:15  T. Reyes     Kitchen",
+        "20:48  I. Solberg   BASEMENT",
+        "20:53  I. Solberg   Appraisal room",
+        "21:08  I. Solberg   Appraisal room",
+        "21:22  M. Vidal     Sale room",
+        "21:26  I. Solberg   Terrace service door",
+        "21:58  D. Hahn      Sale room",
+        "22:12  D. Hahn      Security office",
+        "23:31  D. Hahn      VAULT CORRIDOR",
+        "23:49  D. Hahn      Security office"
+      ]
+    },
+    "c4_receipt": {
+      "prompt": "Create a table titled \"Quincaillerie Morel - Hardware - till receipt, 14 December, 17:42\" with columns Item, Quantity, Price and these rows: Plug-in timer switch (24h programmable), 1, 24.90 EUR; TOTAL, , 24.90 EUR. Caption under the table: \"Paid by card ending 4471. Found in the coat of Dr I. Solberg.\"",
+      "lines": [
+        "QUINCAILLERIE MOREL - HARDWARE",
+        "14 December  17:42",
+        "1 x Plug-in timer switch, 24h programmable   24.90 EUR",
+        "TOTAL   24.90 EUR",
+        "Card ending 4471",
+        "(Found in the coat of Dr I. Solberg)"
+      ]
+    },
+    "c9_ingrid_debts": {
+      "prompt": "Create a table titled \"Notice to creditors - Solberg Gemological Laboratory BV (in liquidation)\" with columns Item, Detail and these rows: Liquidators, Van Acker & Roos (Antwerp); Director and personal guarantor, Dr Ingrid Solberg; Outstanding personal guarantee, EUR 412,000; Status, FINAL DEMAND; Payment due, 31 January. Highlight the row \"Outstanding personal guarantee\" in red.",
+      "lines": [
+        "VAN ACKER & ROOS, LIQUIDATORS, ANTWERP",
+        "Notice to creditors",
+        "Solberg Gemological Laboratory BV (in liquidation)",
+        "Director and personal guarantor: Dr Ingrid Solberg",
+        "Outstanding personal guarantee: EUR 412,000",
+        "FINAL DEMAND - payment due 31 January"
+      ]
+    },
+    "c10_insurance": {
+      "prompt": "Create a table titled \"Schedule of insured lots - Maison Verreaux, winter sale\" with columns Lot, Description, Sale estimate, Insured value and these rows: 39, Art Deco emerald brooch, EUR 180,000, EUR 180,000; 40, Pair of old-mine diamond earrings, EUR 420,000, EUR 450,000; 41, The Halcyon 31.02 ct blue diamond, EUR 11,000,000, EUR 14,500,000. Highlight the lot 41 row. Caption under the table: \"Policy holder: Maison Verreaux SARL. Underwriter's note: account in arrears, three months.\"",
+      "lines": [
+        "SCHEDULE OF INSURED LOTS - MAISON VERREAUX, WINTER SALE",
+        "Lot 39  Art Deco emerald brooch      est. EUR 180,000     insured EUR 180,000",
+        "Lot 40  Old-mine diamond earrings    est. EUR 420,000     insured EUR 450,000",
+        "Lot 41  THE HALCYON 31.02 ct         est. EUR 11,000,000  insured EUR 14,500,000",
+        "Policy holder: Maison Verreaux SARL",
+        "Underwriter's note: account in arrears, three months"
+      ]
+    },
+    "c11_replica_analysis": {
+      "prompt": "Create a table titled \"Replica analysis: the Halcyon compared with the stone found in display case 41\" with columns Measurement, Halcyon (pre-sale report), Stone in case 41 and these rows: Length, 18.42 mm, 18.42 mm; Width, 15.87 mm, 15.87 mm; Depth, 10.11 mm, 10.11 mm; Weight, 31.02 ct, 30.71 ct; Material, Type IIb diamond, Glass-ceramic. Caption under the table: \"Cut to the exact proportions recorded only in the appraiser's pre-sale report.\"",
+      "lines": [
+        "INSURER'S FIELD LABORATORY - REPLICA ANALYSIS",
+        "Item recovered from display case 41",
+        "Length   18.42 mm  (Halcyon 18.42 mm)",
+        "Width    15.87 mm  (Halcyon 15.87 mm)",
+        "Depth    10.11 mm  (Halcyon 10.11 mm)",
+        "Material glass-ceramic   Weight 30.71 ct",
+        "Cut to the exact proportions recorded only",
+        "in the appraiser's pre-sale report."
+      ]
+    }
+  },
+  "suspects": [
+    {
+      "id": "margaux",
+      "name": "Margaux Vidal",
+      "role": "Auctioneer and owner",
+      "persona": "Auctioneer and owner of Maison Verreaux. Polished, controlling. Talks in sales language and describes everything as if she were selling it.",
+      "voice": "smooth, measured",
+      "voice_id": "RrBVfXatVwccQ1SY",
+      "guard_start": 35,
+      "responds_to_sympathy": false,
+      "cover_story": "I was on the rostrum all evening, in front of eighty bidders, doing what I do best.",
+      "cover_timeline": [
+        {
+          "id": "margaux_cover",
+          "who": "margaux",
+          "place": "Sale room, on the rostrum",
+          "start": "19:30",
+          "end": "00:00",
+          "status": "claimed"
+        }
+      ],
+      "open_knowledge": [
+        "The Halcyon is a 31-carat blue diamond, lot 41, the centrepiece of the winter sale.",
+        "The stone arrived at 19:00 and was weighed and logged at intake in the appraisal room.",
+        "At 23:47 she lifted the stone for the room and saw at once that it was glass.",
+        "House rule: nobody handles a lot alone, except the appraiser during authentication.",
+        "Dr Ingrid Solberg has authenticated for the house for six years.",
+        "Dieter Hahn runs security. The badge system and the case sensors report to his office.",
+        "Tomás Reyes runs the catering. Celeste Okafor is a long-standing client and bidder."
+      ],
+      "facts": [
+        {
+          "id": "f_margaux_intake",
+          "about": "the intake paperwork, the weighing records, the scale log, or the stone's weight",
+          "text": "She hands over the intake paperwork: the appraisal room's scale log, which records every weighing automatically.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Smooths her jacket and says the paperwork is 'all in order', without offering it.",
+          "adds": {
+            "clue": "c2_scale_log"
+          },
+          "label": "The intake paperwork",
+          "ask": "Can I see the intake paperwork and the weighing records for the Halcyon?"
+        },
+        {
+          "id": "f_margaux_badge",
+          "about": "the badge records, the door access log, or a record of who went through which doors",
+          "text": "As owner she has the master login to the badge system. She prints the door access log and hands it over.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says security is 'Dieter's little kingdom' and glances towards his office.",
+          "adds": {
+            "clue": "c6_door_log",
+            "timeline": [
+              {
+                "who": "ingrid",
+                "place": "Basement (badge 20:48)",
+                "start": "20:48",
+                "end": "20:53",
+                "status": "verified"
+              },
+              {
+                "who": "ingrid",
+                "place": "claim broken",
+                "start": "20:48",
+                "end": "20:53",
+                "status": "disproved"
+              },
+              {
+                "who": "dieter",
+                "place": "Vault corridor (badge 23:31)",
+                "start": "23:31",
+                "end": "23:49",
+                "status": "verified"
+              },
+              {
+                "who": "dieter",
+                "place": "claim broken",
+                "start": "23:31",
+                "end": "23:49",
+                "status": "disproved"
+              }
+            ]
+          },
+          "label": "The badge records",
+          "ask": "I need the badge records for every door tonight."
+        },
+        {
+          "id": "f_margaux_solo",
+          "about": "who handled the stone, who was ever alone with it, the final authentication, or who opened the case at ten past nine",
+          "text": "The only person alone with the Halcyon tonight was Dr Solberg, for final authentication from about ten past nine to twenty past nine. Margaux herself never touched it without one of Dieter's guards beside her.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says every lot is 'handled with the utmost care' and moves on.",
+          "adds": {
+            "flags": [
+              "ingrid_alone_known",
+              "margaux_no_solo_access"
+            ],
+            "note": "Only Ingrid was ever alone with the stone: 21:10 to 21:20. Margaux never handled it alone.",
+            "board": [
+              {
+                "from": "c1_sensor_log",
+                "to": "ingrid",
+                "colour": "brass"
+              },
+              {
+                "from": "c2_scale_log",
+                "to": "ingrid",
+                "colour": "brass"
+              }
+            ],
+            "timeline": [
+              {
+                "who": "ingrid",
+                "place": "Alone with the stone",
+                "start": "21:10",
+                "end": "21:20",
+                "status": "verified"
+              }
+            ]
+          },
+          "label": "Who was alone with the stone",
+          "ask": "Who handled the Halcyon alone tonight, and when?"
+        },
+        {
+          "id": "f_margaux_ingrid_debts",
+          "about": "Ingrid Solberg's background, her money, or her old laboratory",
+          "text": "Ingrid's own laboratory in Antwerp went into liquidation last year and she still owes its creditors. Margaux kept a copy of the creditors' notice in her personnel file and hands it over.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Calls Ingrid 'the finest eye in Europe' and says nothing about her past.",
+          "adds": {
+            "clue": "c9_ingrid_debts"
+          },
+          "label": "Ingrid's background",
+          "ask": "Tell me about Dr Solberg's background and her old laboratory."
+        },
+        {
+          "id": "f_margaux_bankrupt",
+          "about": "the house's finances, its debts, or the insurance on the Halcyon",
+          "text": "The house is close to bankrupt. The Halcyon is insured for fourteen and a half million against an eleven million estimate. She hands over the insurance schedule, and insists she had no way to touch the stone alone.",
+          "locks": [
+            {
+              "type": "topic"
+            },
+            {
+              "type": "holds",
+              "needs": [
+                "c9_ingrid_debts"
+              ]
+            }
+          ],
+          "alt_locks": [
+            [
+              {
+                "type": "topic",
+                "about": "specifically the insurance value or the insurance policy on the Halcyon, pressed directly"
+              }
+            ]
+          ],
+          "tell": "Says the house has 'never been in better health' a little too brightly.",
+          "adds": {
+            "clue": "c10_insurance",
+            "flags": [
+              "bankruptcy_known"
+            ]
+          },
+          "label": "The insurance on the Halcyon",
+          "ask": "What is the Halcyon insured for, and how are the house's finances?"
+        }
+      ],
+      "openers": [
+        {
+          "label": "What happened tonight",
+          "ask": "Tell me what happened tonight, from the beginning."
+        }
+      ]
+    },
+    {
+      "id": "dieter",
+      "name": "Dieter Hahn",
+      "role": "Head of security",
+      "persona": "Head of security. Stiff, procedural, hates being questioned. Quotes procedure and gives times to the minute.",
+      "voice": "low, clipped",
+      "voice_id": "yk2FCQroF3f6O5Zg",
+      "guard_start": 40,
+      "responds_to_sympathy": false,
+      "cover_story": "I was at my post in the security office all evening.",
+      "cover_timeline": [
+        {
+          "id": "dieter_cover",
+          "who": "dieter",
+          "place": "Security office, at his post",
+          "start": "19:00",
+          "end": "00:00",
+          "status": "claimed"
+        }
+      ],
+      "open_knowledge": [
+        "The blackout lasted four minutes, from 23:40 to 23:44.",
+        "The cameras restarted at 23:45.",
+        "The display case has its own sensor, on battery backup.",
+        "Every door in the building needs a badge.",
+        "Tomás Reyes, the caterer, has a criminal conviction on file. It came up in vetting.",
+        "Dr Solberg was on the stage beside Madame Vidal when the lights went out."
+      ],
+      "facts": [
+        {
+          "id": "f_dieter_sensor",
+          "about": "the display case sensor, the alarm records, or whether the case was opened",
+          "text": "He prints the display case sensor log. It shows the case was closed from 21:20 until 23:47. Nobody opened it during the blackout.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says all alarm systems 'performed to specification' and offers no printout.",
+          "adds": {
+            "clue": "c1_sensor_log",
+            "note": "The case stayed closed through the blackout. The stone was not swapped in the dark.",
+            "timeline": [
+              {
+                "who": "case",
+                "place": "Case open (intake)",
+                "start": "19:05",
+                "end": "19:20",
+                "status": "verified"
+              },
+              {
+                "who": "case",
+                "place": "Case open (authentication)",
+                "start": "21:10",
+                "end": "21:20",
+                "status": "verified"
+              },
+              {
+                "who": "case",
+                "place": "Case closed, not opened",
+                "start": "21:20",
+                "end": "23:47",
+                "status": "verified"
+              }
+            ]
+          },
+          "label": "The display case sensor log",
+          "ask": "Show me the display case sensor log."
+        },
+        {
+          "id": "f_dieter_grid",
+          "about": "what caused the blackout, the power supply, the fuses, or whether it was a power cut",
+          "text": "It was not a grid failure. The street and the village stayed lit. The main breaker in the basement fuse cabinet dropped and came back on its own after exactly four minutes. Breakers do not do that.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says the power loss is 'under review' and that he does not speculate.",
+          "adds": {
+            "flags": [
+              "blackout_not_grid"
+            ],
+            "note": "The blackout was not a grid failure. The breaker in the basement fuse cabinet dropped for exactly four minutes."
+          },
+          "label": "What caused the blackout",
+          "ask": "Was it a power cut, or did something in this building trip?"
+        },
+        {
+          "id": "f_dieter_absent",
+          "about": "where he really was during the blackout, his badge at the vault corridor, or leaving his post",
+          "text": "He left the security office from 23:30 to 23:50. Celeste Okafor paid him two thousand euros for a private look at the vault corridor. He badged her in at 23:31 and waited at the far door. He did not go near the sale room or the stone.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c6_door_log"
+              ]
+            }
+          ],
+          "alt_locks": [
+            [
+              {
+                "type": "evidence",
+                "needs": [
+                  "c8_celeste_viewing"
+                ]
+              }
+            ]
+          ],
+          "tell": "Straightens his tie and repeats the cover story word for word.",
+          "adds": {
+            "clue": "c7_dieter_absence",
+            "flags": [
+              "dieter_cleared"
+            ],
+            "timeline": [
+              {
+                "who": "dieter",
+                "place": "Vault corridor, with Celeste",
+                "start": "23:30",
+                "end": "23:50",
+                "status": "verified"
+              },
+              {
+                "who": "dieter",
+                "place": "claim broken",
+                "start": "23:30",
+                "end": "23:50",
+                "status": "disproved"
+              }
+            ]
+          },
+          "label": "Where he was during the blackout",
+          "ask": "Where were you during the blackout?",
+          "ask_with": "Look at this. Where were you really during the blackout, and who was with you?"
+        }
+      ],
+      "openers": []
+    },
+    {
+      "id": "celeste",
+      "name": "Celeste Okafor",
+      "role": "Collector and bidder",
+      "persona": "Wealthy collector and bidder. Charming, amused, answers questions with questions.",
+      "voice": "light, amused",
+      "voice_id": "hwprodc10s19s100",
+      "guard_start": 30,
+      "responds_to_sympathy": true,
+      "cover_story": "I was in the sale room with a glass of champagne, like everyone else.",
+      "cover_timeline": [
+        {
+          "id": "celeste_cover",
+          "who": "celeste",
+          "place": "Sale room, with champagne",
+          "start": "21:30",
+          "end": "00:00",
+          "status": "claimed"
+        }
+      ],
+      "open_knowledge": [
+        "She came to bid on the Halcyon and has bought from Maison Verreaux for ten years.",
+        "She attended the public preview at ten o'clock.",
+        "Margaux Vidal is a superb saleswoman.",
+        "Dr Solberg used to run her own laboratory in Antwerp."
+      ],
+      "facts": [
+        {
+          "id": "f_celeste_viewing",
+          "about": "where she really was during the blackout, the vault corridor, or paying Dieter",
+          "text": "She paid Dieter Hahn for a private look at the vault corridor and was there from 23:31 until after the lights came back. She never went near the sale room. And at the ten o'clock preview the Halcyon looked dull to her, with no fire in it.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c6_door_log"
+              ]
+            }
+          ],
+          "alt_locks": [
+            [
+              {
+                "type": "evidence",
+                "needs": [
+                  "c7_dieter_absence"
+                ]
+              }
+            ]
+          ],
+          "tell": "Laughs and asks whether the investigator always works this late.",
+          "adds": {
+            "clue": "c8_celeste_viewing",
+            "flags": [
+              "celeste_cleared",
+              "stone_dull_known"
+            ],
+            "timeline": [
+              {
+                "who": "celeste",
+                "place": "Vault corridor",
+                "start": "23:31",
+                "end": "23:46",
+                "status": "verified"
+              },
+              {
+                "who": "celeste",
+                "place": "claim broken",
+                "start": "23:31",
+                "end": "23:46",
+                "status": "disproved"
+              },
+              {
+                "who": "case",
+                "place": "Stone looks dull (Celeste)",
+                "start": "22:00",
+                "end": "22:10",
+                "status": "verified"
+              }
+            ]
+          },
+          "label": "Where she was during the blackout",
+          "ask": "Where were you during the blackout?",
+          "ask_with": "Look at this. Where were you really when the lights went out?"
+        },
+        {
+          "id": "f_celeste_dull",
+          "about": "how the stone looked at the ten o'clock preview",
+          "text": "At the ten o'clock preview the Halcyon looked dull to her: flat, no fire. She assumed it was the lighting.",
+          "locks": [
+            {
+              "type": "topic"
+            },
+            {
+              "type": "flag",
+              "flag": "celeste_talkative"
+            }
+          ],
+          "tell": "Says the preview was 'perfectly pleasant' and sips her champagne.",
+          "adds": {
+            "flags": [
+              "stone_dull_known"
+            ],
+            "note": "Celeste thought the stone looked dull at the 22:00 preview, before the blackout.",
+            "timeline": [
+              {
+                "who": "case",
+                "place": "Stone looks dull (Celeste)",
+                "start": "22:00",
+                "end": "22:10",
+                "status": "verified"
+              }
+            ]
+          },
+          "label": "The ten o'clock preview",
+          "ask": "How did the stone look to you at the ten o'clock preview?",
+          "hide_when_locked": true
+        },
+        {
+          "id": "f_celeste_ingrid_debts",
+          "about": "Ingrid Solberg's background, her money, or her old laboratory in Antwerp",
+          "text": "Ingrid's Antwerp laboratory collapsed last year owing a great deal of money. Celeste was a client and received the creditors' notice herself. She still has it and hands it over.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says one never discusses a lady's finances, and smiles.",
+          "adds": {
+            "clue": "c9_ingrid_debts"
+          },
+          "label": "Ingrid's background",
+          "ask": "What do you know about Dr Solberg and her old laboratory?"
+        }
+      ],
+      "openers": []
+    },
+    {
+      "id": "tomas",
+      "name": "Tomás Reyes",
+      "role": "Head of catering",
+      "persona": "Head of catering. Nervous, friendly, over-explains and apologises.",
+      "voice": "fast, anxious",
+      "voice_id": "dME3IWyZBvmh1n1q",
+      "guard_start": 60,
+      "responds_to_sympathy": true,
+      "cover_story": "I was at the bar all evening. Ask anyone.",
+      "cover_timeline": [
+        {
+          "id": "tomas_cover",
+          "who": "tomas",
+          "place": "Terrace bar, all evening",
+          "start": "19:40",
+          "end": "00:00",
+          "status": "claimed"
+        }
+      ],
+      "open_knowledge": [
+        "He runs the catering: three bar stations on the terrace and canapés in the sale room.",
+        "He was at bar station 3 for most of the night.",
+        "The catering staff were told to stay out of the house corridors.",
+        "During the blackout the terrace lanterns went out too. The guests laughed, then stopped laughing."
+      ],
+      "facts": [
+        {
+          "id": "f_tomas_grid",
+          "about": "the blackout as seen from the terrace, or whether lights outside the house stayed on",
+          "text": "From the terrace he could see the village across the valley and the lamps on the road. They all stayed on. Only the house went dark.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Says it was 'really dark, really, really dark' and laughs nervously.",
+          "adds": {
+            "flags": [
+              "blackout_not_grid"
+            ],
+            "note": "Only the house went dark. The village and the road stayed lit. Something inside the house cut the power."
+          },
+          "label": "The blackout, seen from the terrace",
+          "ask": "What did you see from the terrace when the lights went out?"
+        },
+        {
+          "id": "f_tomas_ice",
+          "about": "odd or unusual requests that evening, Ingrid Solberg at the bar, or ice buckets",
+          "text": "At about twenty past nine Dr Solberg asked for her own ice bucket at bar station 3 and said nobody was to touch it. She does not even drink. It is still there.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Starts listing the canapés, then stops himself.",
+          "adds": {
+            "flags": [
+              "ice_bucket_known"
+            ],
+            "note": "Ingrid ordered her own ice bucket at bar station 3 at 21:20 and said nobody was to touch it.",
+            "timeline": [
+              {
+                "who": "ingrid",
+                "place": "Bar station 3 (ice bucket)",
+                "start": "21:20",
+                "end": "21:26",
+                "status": "verified"
+              }
+            ]
+          },
+          "label": "Odd requests tonight",
+          "ask": "Did anyone ask you for anything odd tonight?"
+        },
+        {
+          "id": "f_tomas_sighting",
+          "about": "where he was around 20:50, ten to nine, the early evening before the sale, or the basement",
+          "text": "At about ten to nine he was smoking in the basement corridor, which would get him fired. He saw Dr Solberg come out of the fuse room at the end of the corridor and go upstairs. She did not see him.",
+          "locks": [
+            {
+              "type": "topic"
+            },
+            {
+              "type": "trust"
+            }
+          ],
+          "tell": "Wipes his hands on his apron and says he was 'around, you know, just around' far too quickly.",
+          "also_opens": [
+            "f_tomas_ice"
+          ],
+          "adds": {
+            "clue": "c5_tomas_sighting",
+            "timeline": [
+              {
+                "who": "tomas",
+                "place": "Basement corridor, smoking",
+                "start": "20:45",
+                "end": "20:55",
+                "status": "verified"
+              },
+              {
+                "who": "tomas",
+                "place": "claim broken",
+                "start": "20:45",
+                "end": "20:55",
+                "status": "disproved"
+              },
+              {
+                "who": "ingrid",
+                "place": "Basement fuse room (seen by Tomás)",
+                "start": "20:48",
+                "end": "20:52",
+                "status": "verified"
+              },
+              {
+                "who": "ingrid",
+                "place": "claim broken",
+                "start": "20:48",
+                "end": "20:53",
+                "status": "disproved"
+              }
+            ]
+          },
+          "label": "Where he was at ten to nine",
+          "ask": "Where were you at about ten to nine, before the sale?"
+        },
+        {
+          "id": "f_tomas_conviction",
+          "about": "his criminal record or his old conviction",
+          "text": "The conviction is from when he was nineteen. He drove his cousin's car without a licence. It had nothing to do with theft.",
+          "locks": [
+            {
+              "type": "topic"
+            }
+          ],
+          "tell": "Goes pale and asks who told you that.",
+          "adds": {
+            "flags": [
+              "tomas_cleared"
+            ],
+            "note": "Tomás's conviction was for driving without a licence at nineteen. Unrelated to theft."
+          }
+        }
+      ],
+      "openers": [
+        {
+          "label": "Where he was tonight",
+          "ask": "Where were you tonight?"
+        }
+      ],
+      "rapport": {
+        "label": "Reassure him",
+        "ask": "Relax. I don't care about staff rules or a cigarette. Whatever you tell me stays between us."
+      }
+    },
+    {
+      "id": "ingrid",
+      "name": "Ingrid Solberg",
+      "role": "Gemologist",
+      "persona": "The gemologist who authenticated the stone. Calm, precise, slightly bored. Corrects the investigator's terminology.",
+      "voice": "even, unhurried",
+      "voice_id": "MsHBgVs7A2gIyIaY",
+      "guard_start": 20,
+      "responds_to_sympathy": false,
+      "cover_story": "I authenticated the stone at a quarter past nine, and I was on stage beside Margaux when the lights failed. Eighty people saw me.",
+      "cover_timeline": [
+        {
+          "id": "ingrid_cover_1",
+          "who": "ingrid",
+          "place": "Appraisal room, working",
+          "start": "19:00",
+          "end": "21:20",
+          "status": "claimed"
+        },
+        {
+          "id": "ingrid_cover_2",
+          "who": "ingrid",
+          "place": "On stage (80 witnesses)",
+          "start": "23:30",
+          "end": "23:50",
+          "status": "verified"
+        }
+      ],
+      "open_knowledge": [
+        "She is the house gemologist and has authenticated for Maison Verreaux for six years.",
+        "The Halcyon is a 31-carat fancy vivid blue, type IIb. It weighed 31.02 carats at intake at 19:00.",
+        "Final authentication took place in the appraisal room from about ten past nine to twenty past nine. She works alone, which is standard practice.",
+        "After authentication the stone was locked in the display case.",
+        "'Glass' is the wrong word for the replica. It is a glass-ceramic simulant.",
+        "She was on stage beside Margaux from before the blackout until the swap was discovered."
+      ],
+      "facts": [
+        {
+          "id": "f_ingrid_calibration",
+          "kind": "claim",
+          "about": "the weight difference on the scale log",
+          "text": "Her explanation for the weight difference: the appraisal scale drifts when the room warms up. A discrepancy of 0.31 carats is a calibration error, and she says she noted it at the time.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c2_scale_log"
+              ]
+            }
+          ],
+          "tell": "Says the instruments in her room are her concern, and looks at her watch.",
+          "adds": {
+            "flags": [
+              "shown_scale_log"
+            ],
+            "note": "CLAIM: Ingrid says the 0.31 ct difference is scale calibration drift."
+          },
+          "label": "The weight difference",
+          "ask": "Look at the scale log. Why did the stone lose a third of a carat?",
+          "ask_with": "Look at the scale log. Why did the stone lose a third of a carat?",
+          "hide_when_locked": true
+        },
+        {
+          "id": "f_ingrid_basement",
+          "kind": "claim",
+          "about": "her being in the basement at about ten to nine",
+          "text": "Her explanation for the basement: she went down to the store at about ten to nine to fetch her equipment case, and was there two minutes.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c6_door_log"
+              ]
+            }
+          ],
+          "alt_locks": [
+            [
+              {
+                "type": "evidence",
+                "needs": [
+                  "c5_tomas_sighting"
+                ]
+              }
+            ]
+          ],
+          "tell": "Says she was in the appraisal room all evening until the sale, in exactly the same words as before.",
+          "adds": {
+            "note": "CLAIM: Ingrid admits she was in the basement at 20:50, 'fetching her equipment case'.",
+            "timeline": [
+              {
+                "who": "ingrid",
+                "place": "Basement (admitted)",
+                "start": "20:48",
+                "end": "20:52",
+                "status": "verified"
+              },
+              {
+                "who": "ingrid",
+                "place": "claim broken",
+                "start": "20:48",
+                "end": "20:53",
+                "status": "disproved"
+              }
+            ]
+          },
+          "label": "The basement at ten to nine",
+          "ask": "What were you doing in the basement at ten to nine?",
+          "ask_with": "Look at this. What were you doing in the basement at ten to nine?",
+          "hide_when_locked": true
+        },
+        {
+          "id": "f_ingrid_timer",
+          "kind": "claim",
+          "about": "the timer switch she bought",
+          "text": "Her explanation for the receipt: the timer is for the lamp over her orchids at home. She does not see what it has to do with anything.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c4_receipt"
+              ]
+            }
+          ],
+          "tell": "Says she does not see the relevance, and waits.",
+          "adds": {
+            "note": "CLAIM: Ingrid says the timer was for a plant lamp at home."
+          },
+          "label": "The timer receipt",
+          "ask": "Look at this receipt. Why did you buy a timer switch three days ago?",
+          "ask_with": "Look at this receipt. Why did you buy a timer switch three days ago?",
+          "hide_when_locked": true
+        },
+        {
+          "id": "f_ingrid_debts",
+          "kind": "claim",
+          "about": "her debts and her failed laboratory",
+          "text": "Yes, her laboratory failed and she owes money. So does half of Antwerp. Debt is not theft.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c9_ingrid_debts"
+              ]
+            }
+          ],
+          "tell": "Says her private affairs are in order, thank you.",
+          "adds": {
+            "note": "Ingrid admits the debt: 'Debt is not theft.'"
+          },
+          "label": "Her debts",
+          "ask": "Look at this notice. You owe more than four hundred thousand euros.",
+          "ask_with": "Look at this notice. You owe more than four hundred thousand euros.",
+          "hide_when_locked": true
+        },
+        {
+          "id": "f_ingrid_ice",
+          "kind": "claim",
+          "about": "the ice bucket at station 3",
+          "text": "Her explanation for the ice bucket: she asked for ice for a headache. Anyone on that terrace could have dropped something into it.",
+          "locks": [
+            {
+              "type": "evidence",
+              "needs": [
+                "c12_ice_bucket"
+              ]
+            }
+          ],
+          "tell": "Asks, with faint amusement, whether the investigation has moved on to the catering.",
+          "adds": {
+            "note": "CLAIM: Ingrid says the ice was for a headache and anyone could have used the bucket."
+          },
+          "label": "Her ice bucket",
+          "ask": "We found the Halcyon in the ice bucket you ordered. Explain that.",
+          "ask_with": "We found the Halcyon in the ice bucket you ordered. Explain that.",
+          "hide_when_locked": true
+        }
+      ],
+      "openers": [
+        {
+          "label": "Where she was tonight",
+          "ask": "Where were you tonight, and during the blackout?"
+        },
+        {
+          "label": "Her work on the stone",
+          "ask": "Tell me about authenticating the Halcyon tonight."
+        }
+      ]
+    }
+  ],
+  "places": [
+    {
+      "id": "pedestal",
+      "name": "the fake stone",
+      "aliases": [
+        "the fake",
+        "the replica",
+        "the display case",
+        "the pedestal",
+        "the glass"
+      ],
+      "visible_after": null,
+      "finds": [
+        "c11_replica_analysis"
+      ],
+      "report": "Lab's back on your photos, boss. It's a glass-ceramic copy, and it's cut to the Halcyon's exact proportions, to the hundredth of a millimetre. Those numbers only exist in the appraiser's pre-sale report."
+    },
+    {
+      "id": "appraisal_room",
+      "name": "the appraisal room",
+      "aliases": [
+        "the appraisal room",
+        "the scale",
+        "the study",
+        "the desk"
+      ],
+      "visible_after": null,
+      "finds": [
+        "c2_scale_log"
+      ],
+      "report": "The scale has a memory, boss. I've printed its log. Thirty-one point oh two carats at seven. Thirty point seven one at a quarter past nine. A stone doesn't lose a third of a carat in two hours."
+    },
+    {
+      "id": "basement",
+      "name": "the basement",
+      "aliases": [
+        "the basement",
+        "the cellar",
+        "the fuse cabinet",
+        "the fuse box",
+        "the fuses"
+      ],
+      "visible_after": {
+        "flag": "blackout_not_grid"
+      },
+      "finds": [
+        "c3_fuse_timer"
+      ],
+      "report": "There's a plug-in timer switch wired into the fuse cabinet, boss. Set for twenty to midnight, four minutes. Somebody scheduled that blackout.",
+      "locked_report": "Nothing down there says anything to me yet, boss. Find out what actually cut the power first."
+    },
+    {
+      "id": "coat_check",
+      "name": "the coat check",
+      "aliases": [
+        "the coat check",
+        "the coats",
+        "Ingrid's coat",
+        "the cloakroom"
+      ],
+      "visible_after": {
+        "clue": "c3_fuse_timer"
+      },
+      "finds": [
+        "c4_receipt"
+      ],
+      "report": "Solberg's coat, inside pocket. A hardware shop receipt, three days old. One plug-in timer switch, twenty-four ninety.",
+      "locked_report": "I can't go through eighty coats on a hunch, boss. Give me a reason to pick one."
+    },
+    {
+      "id": "bar3",
+      "name": "bar station 3",
+      "aliases": [
+        "bar station 3",
+        "station 3",
+        "the ice bucket",
+        "the bar",
+        "the ice"
+      ],
+      "visible_after": {
+        "flag": "ice_bucket_known"
+      },
+      "finds": [
+        "c12_ice_bucket"
+      ],
+      "report": "Boss. Bottom of the ice bucket at station three. Thirty-one carats, blue, and nearly invisible in the water. That's the Halcyon.",
+      "locked_report": "Three bars, forty buckets, boss. Tell me which one and why.",
+      "moved_report": "The bucket's here, boss, but it's only ice and water. And the napkin beside it is soaked. Somebody has had a hand in it tonight.",
+      "gone_report": "The bars are cleared, boss. The ice went down the drain an hour ago."
+    },
+    {
+      "id": "appraisal_bin",
+      "name": "the appraisal room bin",
+      "aliases": [
+        "the bin",
+        "the wastepaper basket",
+        "the glove"
+      ],
+      "visible_after": {
+        "flag": "stone_moved"
+      },
+      "finds": [
+        "c13_wet_glove"
+      ],
+      "report": "In the appraisal room bin: one evening glove, soaking wet and ice cold. She's had her hand in that bucket, boss. The stone's gone from station three."
+    }
+  ],
+  "events": [
+    {
+      "at": "02:30",
+      "id": "bars_cleared",
+      "lines": {
+        "found_by_catering": "Boss, catering just cleared the bars, and one of the waiters nearly swallowed his tongue. The Halcyon was in the ice bucket at station three. Ask the caterer who ordered that bucket.",
+        "ice_poured": "Half past two, boss. Catering has cleared the terrace bars. The ice buckets are gone.",
+        "already_searched": "Half past two, boss. Catering is clearing the bars. Good thing you got to station three first."
+      }
+    },
+    {
+      "at": "04:00",
+      "id": "lawyer",
+      "lines": {
+        "default": "Four o'clock, boss. Celeste Okafor's lawyer has just walked in. She'll still talk to you, but she will be more careful."
+      }
+    },
+    {
+      "at": "05:30",
+      "id": "final_warning",
+      "lines": {
+        "default": "Half past five, boss. Margaux Vidal wants a conclusion. The doors open at six. You have time for two more moves. Ring the bell in the sale room when you're ready."
+      }
+    }
+  ],
+  "triggers": [
+    {
+      "id": "smoking_to_margaux",
+      "suspect": "margaux",
+      "detect": "the investigator tells Margaux that Tomás was smoking, or was in the basement corridor when he should not have been"
+    },
+    {
+      "id": "bankruptcy_to_celeste",
+      "suspect": "celeste",
+      "detect": "the investigator tells Celeste that the auction house is bankrupt, in debt, or in financial trouble"
+    },
+    {
+      "id": "promise_discretion",
+      "suspect": "tomas",
+      "detect": "the investigator reassures Tomás, promises discretion, or says they do not care about smoking or minor rule-breaking"
+    }
+  ],
+  "hints": [
+    {
+      "id": "h_sensor",
+      "done": {
+        "clue": "c1_sensor_log"
+      },
+      "tiers": [
+        "Everyone says it happened in the dark, boss. Has anyone actually checked whether that case opened in the dark?",
+        "Dieter Hahn runs the alarms. Ask him for a record, not an opinion.",
+        "Walk up to Dieter and say: show me the display case sensor log."
+      ]
+    },
+    {
+      "id": "h_scale",
+      "done": {
+        "clue": "c2_scale_log"
+      },
+      "tiers": [
+        "If the case never opened in the dark, boss, the swap came earlier. Something must have measured that stone tonight.",
+        "The stone was weighed at intake. Margaux has the paperwork, or look around the appraisal room yourself.",
+        "Ask Margaux: can I see the intake paperwork and the weighing records?"
+      ]
+    },
+    {
+      "id": "h_solo",
+      "done": {
+        "flag": "ingrid_alone_known"
+      },
+      "tiers": [
+        "The weight changed at a quarter past nine, boss. Who was in the room?",
+        "Ask Margaux who was ever alone with the stone.",
+        "Ask Margaux: who handled the Halcyon alone tonight, and when?"
+      ]
+    },
+    {
+      "id": "h_grid",
+      "done": {
+        "flag": "blackout_not_grid"
+      },
+      "tiers": [
+        "That blackout was awfully tidy, boss. Four minutes, on the dot.",
+        "Ask someone what actually caused it. Dieter knows the building. Tomás could see the village from the terrace.",
+        "Ask Dieter: was it a power cut, or did something in this building trip?"
+      ]
+    },
+    {
+      "id": "h_timer",
+      "done": {
+        "clue": "c3_fuse_timer"
+      },
+      "tiers": [
+        "If the house cut its own power, boss, the answer is wherever the fuses are.",
+        "The fuse cabinet is in the basement. The cellar door is in the garden, east side.",
+        "Go down the cellar steps and search the fuse cabinet."
+      ]
+    },
+    {
+      "id": "h_sighting",
+      "done": {
+        "clue": "c5_tomas_sighting"
+      },
+      "tiers": [
+        "Someone was downstairs earlier than they admit, boss.",
+        "Ask the caterer about before the sale. He's scared of something small. Tell him you don't care about it.",
+        "Tell Tomás you don't care about staff rules, then ask where he was at ten to nine."
+      ]
+    },
+    {
+      "id": "h_ice",
+      "done": {
+        "flag": "ice_bucket_known"
+      },
+      "tiers": [
+        "A thief who never left the stage needed somewhere to put thirty-one carats, boss.",
+        "Barmen notice strange orders. Ask Tomás.",
+        "Ask Tomás: did anyone ask you for anything odd tonight?"
+      ]
+    },
+    {
+      "id": "h_bar3",
+      "done": {
+        "any": [
+          {
+            "clue": "c12_ice_bucket"
+          },
+          {
+            "flag": "stone_moved"
+          },
+          {
+            "flag": "ice_gone"
+          }
+        ]
+      },
+      "tiers": [
+        "A diamond is nearly invisible in water, boss.",
+        "That ice bucket at station three. Nobody was to touch it.",
+        "Go to bar station three on the terrace and search the ice bucket."
+      ]
+    },
+    {
+      "id": "h_receipt",
+      "done": {
+        "clue": "c4_receipt"
+      },
+      "tiers": [
+        "Timers come from shops, boss, and shops give receipts.",
+        "People keep receipts in coat pockets. The coat check is in the entrance hall.",
+        "Search Ingrid Solberg's coat at the coat check."
+      ]
+    },
+    {
+      "id": "h_accuse",
+      "done": {
+        "flag": "never"
+      },
+      "tiers": [
+        "You have enough, boss. Who was alone with the stone when the weight changed?",
+        "Ring the auction bell in the sale room and name her.",
+        "Ring the bell. Say Ingrid Solberg swapped it at a quarter past nine, during authentication."
+      ]
+    }
+  ],
+  "replay": [
+    {
+      "t": "19:00",
+      "who": "ingrid",
+      "at": "appraisal",
+      "text": "19:00  The Halcyon arrives and is weighed: 31.02 carats.",
+      "credit": {
+        "clue": "c2_scale_log"
+      }
+    },
+    {
+      "t": "20:48",
+      "who": "ingrid",
+      "at": "fuse",
+      "text": "20:48  Ingrid badges into the basement and fits a timer to the fuse cabinet.",
+      "credit": {
+        "any": [
+          {
+            "clue": "c3_fuse_timer"
+          },
+          {
+            "clue": "c6_door_log"
+          }
+        ]
+      }
+    },
+    {
+      "t": "20:50",
+      "who": "tomas",
+      "at": "basement_corridor",
+      "text": "20:50  Tomás, smoking in the basement corridor, sees her leave.",
+      "credit": {
+        "clue": "c5_tomas_sighting"
+      }
+    },
+    {
+      "t": "21:15",
+      "who": "ingrid",
+      "at": "appraisal",
+      "text": "21:15  Alone with the stone for authentication, Ingrid makes the swap. The scale logs 30.71 carats.",
+      "credit": {
+        "part": "timing"
+      }
+    },
+    {
+      "t": "21:20",
+      "who": "ingrid",
+      "at": "bar3",
+      "text": "21:20  She asks for her own ice bucket at station 3 and drops the real stone in it.",
+      "credit": {
+        "part": "stone"
+      }
+    },
+    {
+      "t": "21:22",
+      "who": "margaux",
+      "at": "pedestal",
+      "text": "21:22  The replica is locked in the display case. It is not opened again until 23:47.",
+      "credit": {
+        "clue": "c1_sensor_log"
+      }
+    },
+    {
+      "t": "22:00",
+      "who": "celeste",
+      "at": "pedestal_front",
+      "text": "22:00  Celeste views the stone at the preview and thinks it looks dull.",
+      "credit": {
+        "flag": "stone_dull_known"
+      }
+    },
+    {
+      "t": "23:31",
+      "who": "dieter",
+      "at": "vault",
+      "text": "23:31  Dieter lets Celeste into the vault corridor and leaves his post.",
+      "credit": {
+        "clue": "c7_dieter_absence"
+      }
+    },
+    {
+      "t": "23:40",
+      "who": "ingrid",
+      "at": "stage",
+      "text": "23:40  The timer cuts the power. Ingrid is on stage beside Margaux, seen by eighty people.",
+      "credit": {
+        "part": "who"
+      }
+    },
+    {
+      "t": "23:47",
+      "who": "margaux",
+      "at": "pedestal",
+      "text": "23:47  Margaux lifts the stone for the room. It is glass.",
+      "credit": {
+        "part": "who"
+      }
+    }
+  ],
+  "noor": {
+    "voice_id": "7Qu2QSs0IjinH2yU"
+  },
+  "about": "Tonight a 31-carat blue diamond, the Halcyon, was swapped for a glass copy at the Maison Verreaux auction. The lights went out for four minutes at 23:40, and at 23:47 the fake was discovered. One of the five people here did it. Find out when the diamond was swapped, who had the chance, and where the real one is now. Then ring the bell in the sale room and name the thief.",
+  "goals": [
+    {
+      "id": "g_blackout",
+      "question": "Was the diamond really taken during the blackout?",
+      "answer": "No. The display case never opened in the dark.",
+      "how": "Ask Dieter, head of security, for the display case sensor log.",
+      "done": {
+        "clue": "c1_sensor_log"
+      }
+    },
+    {
+      "id": "g_when",
+      "question": "So when was it swapped?",
+      "answer": "At about 21:15. The stone weighed less after that.",
+      "how": "Ask Margaux, the owner, for the intake paperwork.",
+      "done": {
+        "clue": "c2_scale_log"
+      }
+    },
+    {
+      "id": "g_who",
+      "question": "Who had the chance at 21:15?",
+      "answer": "Only Ingrid Solberg was alone with the stone.",
+      "how": "Ask Margaux who was ever alone with the stone.",
+      "done": {
+        "flag": "ingrid_alone_known"
+      }
+    },
+    {
+      "id": "g_where",
+      "question": "Where is the real diamond now?",
+      "answer": "In the ice bucket Ingrid ordered at bar station 3.",
+      "answer_alt": "It was in Ingrid's ice bucket at bar station 3, but it is gone from there now.",
+      "how": "Ask Tomás, the caterer, about odd requests. Then search where he points.",
+      "done": {
+        "any": [
+          {
+            "clue": "c12_ice_bucket"
+          },
+          {
+            "flag": "stone_moved_seen"
+          },
+          {
+            "clue": "c13_wet_glove"
+          }
+        ]
+      }
+    },
+    {
+      "id": "g_accuse",
+      "question": "Name the thief.",
+      "answer": "",
+      "how": "Ring the auction bell on the stage in the sale room.",
+      "done": {
+        "flag": "never"
+      }
+    }
+  ]
+}

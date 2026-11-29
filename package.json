@@ -1,0 +1,37 @@
+{
+  "name": "four-minutes-dark",
+  "private": true,
+  "type": "module",
+  "description": "A fifteen-minute voice interrogation mystery, played as a top-down 2D RPG.",
+  "scripts": {
+    "dev": "concurrently -k -n server,web \"node --watch-path=server --watch-path=case server/index.ts\" \"vite\"",
+    "build": "vite build",
+    "start": "vite build && node server/index.ts",
+    "serve": "node server/index.ts",
+    "assets": "node scripts/generate-assets.ts",
+    "docs": "node scripts/warm-documents.ts",
+    "test": "node --test test/*.test.ts",
+    "test:path": "node scripts/play-shortest-path.ts",
+    "test:leaks": "node scripts/adversarial.ts",
+    "saves": "node scripts/make-demo-saves.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "engines": {
+    "node": ">=23.6"
+  },
+  "dependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "phaser": "^3.90.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.0.7",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}

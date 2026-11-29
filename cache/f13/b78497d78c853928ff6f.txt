@@ -1,0 +1,2 @@
+asset fuse_cabinet
+An open grey electrical fuse cabinet with rows of switches and a red warning sign, seen from the front for a top-down RPG video game, seen from a three-quarter view. Flat colours, bold dark outline, transparent background, one object only.

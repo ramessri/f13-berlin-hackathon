@@ -1,0 +1,2 @@
+asset garden_wall
+Seamless square ground texture for a top-down RPG video game: a mossy grey fieldstone garden wall, seen from the front, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

@@ -1,0 +1,2 @@
+asset microscope
+A black and silver laboratory microscope for a top-down RPG video game, seen from a three-quarter view. Flat colours, bold dark outline, transparent background, one object only.

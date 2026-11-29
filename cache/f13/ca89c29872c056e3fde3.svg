@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 305" width="640" height="305" role="img" aria-labelledby="dvf576b2-t dvf576b2-d" font-family="Saans, 'Helvetica Neue', Helvetica, Arial, sans-serif" style="font-variant-numeric:tabular-nums">
+<title id="dvf576b2-t">Alibi timeline - the night of the sale</title>
+<desc id="dvf576b2-d">Gantt chart: Alibi timeline - the night of the sale. 6 rows: Margaux, 28 Nov, 19:00; Dieter — Security office, at his post (claimed), 28 Nov, 19:00–29 Nov, 00:00; Celeste, 28 Nov, 19:00; Tomás, 28 Nov, 19:00; Ingrid — On stage (80 witnesses) (verified), 23:30–23:50; Display case — Open (intake/auth) &amp; closed (verified), 19:05–23:47. Marked: Blackout begins (28 Nov 2026, 23:40).</desc>
+<rect width="640" height="305" fill="#ffffff" data-role="background"/>
+<!--Title--><g data-part="title" data-role="title"><title>Title</title>
+<text x="320" y="31.4" font-size="15" font-weight="500" fill="#000000" text-anchor="middle" data-role="title">Alibi timeline - the night of the sale</text>
+</g>
+<!--Subtitle--><g data-part="subtitle" data-role="caption"><title>Subtitle</title>
+<text x="320" y="47.36" font-size="11" fill="#5c5c5c" text-anchor="middle" data-role="caption">Clock time, 19:00–00:00</text>
+</g>
+<g transform="translate(20 64)"><!--Gridlines--><g data-part="gridlines" data-role="grid"><title>Gridlines</title>
+<line x1="297.2" y1="18" x2="297.2" y2="221" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="443.6" y1="18" x2="443.6" y2="221" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+<line x1="590" y1="18" x2="590" y2="221" stroke="#9a9a9a" stroke-width="0.75" stroke-dasharray="0.1 3.5" stroke-linecap="round"/>
+</g><!--Time axis--><g data-part="x-axis" data-role="axis"><title>Time axis</title>
+<line x1="214" y1="18" x2="600" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="297.2" y1="14" x2="297.2" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="443.6" y1="14" x2="443.6" y2="18" stroke="#000000" stroke-width="1"/>
+<line x1="590" y1="14" x2="590" y2="18" stroke="#000000" stroke-width="1"/>
+</g><!--Blackout begins: 28 Nov 2026, 23:40--><line x1="566.21" y1="22" x2="566.21" y2="221" stroke="#000000" stroke-width="1" data-part="marker-blackout-begins" data-role="mark"><title>Blackout begins: 28 Nov 2026, 23:40</title></line><!--Margaux: 28 Nov, 19:00--><rect x="224" y="47.5" width="3" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="margaux" data-role="series"><title>Margaux: 28 Nov, 19:00</title></rect><!--Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00--><rect x="224" y="77.5" width="366" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="dieter-security-office-at-his-post-claimed" data-role="series"><title>Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00</title></rect><!--Celeste: 28 Nov, 19:00--><rect x="224" y="107.5" width="3" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="celeste" data-role="series"><title>Celeste: 28 Nov, 19:00</title></rect><!--Tomás: 28 Nov, 19:00--><rect x="224" y="137.5" width="3" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="tomas" data-role="series"><title>Tomás: 28 Nov, 19:00</title></rect><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><rect x="553.4" y="167.5" width="24.4" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="ingrid-on-stage-80-witnesses-verified" data-role="series"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title></rect><!--Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47--><rect x="230.1" y="197.5" width="344.04" height="17" fill="#ffcf22" stroke="#000000" stroke-width="1" data-part="display-case-open-intake-auth-closed-verified" data-role="series"><title>Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47</title></rect><!--Time axis--><g data-part="x-axis" data-role="tick"><title>Time axis</title>
+<text x="297.2" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">28 Nov, 20:00</text>
+<text x="443.6" y="8.36" font-size="11" fill="#000000" text-anchor="middle" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">22:00</text>
+<text x="600" y="8.36" font-size="11" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="tick">29 Nov</text>
+</g><!--Blackout begins: 28 Nov 2026, 23:40--><g data-part="marker-blackout-begins" data-role="label"><title>Blackout begins: 28 Nov 2026, 23:40</title>
+<text x="562.21" y="30.36" font-size="11" font-weight="500" fill="#000000" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="label">Blackout begins</text>
+</g><!--Margaux: 28 Nov, 19:00--><g data-part="margaux" data-role="tick"><title>Margaux: 28 Nov, 19:00</title>
+<text x="204" y="59.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Margaux</text>
+</g><!--Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="tick"><title>Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00</title>
+<text x="204" y="83.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Dieter — Security office, at his post</text>
+<text x="204" y="96.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(claimed)</text>
+</g><!--Celeste: 28 Nov, 19:00--><g data-part="celeste" data-role="tick"><title>Celeste: 28 Nov, 19:00</title>
+<text x="204" y="119.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Celeste</text>
+</g><!--Tomás: 28 Nov, 19:00--><g data-part="tomas" data-role="tick"><title>Tomás: 28 Nov, 19:00</title>
+<text x="204" y="149.97" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Tomás</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="tick"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="204" y="173.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Ingrid — On stage (80 witnesses)</text>
+<text x="204" y="186.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">(verified)</text>
+</g><!--Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47--><g data-part="display-case-open-intake-auth-closed-verified" data-role="tick"><title>Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47</title>
+<text x="204" y="203.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">Display case — Open (intake/auth) &amp;</text>
+<text x="204" y="216.47" font-size="11" fill="#000000" text-anchor="end" data-role="tick">closed (verified)</text>
+</g><!--Margaux: 28 Nov, 19:00--><g data-part="margaux" data-role="value"><title>Margaux: 28 Nov, 19:00</title>
+<text x="232" y="59.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">28 Nov, 19:00</text>
+</g><!--Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00--><g data-part="dieter-security-office-at-his-post-claimed" data-role="value"><title>Dieter — Security office, at his post (claimed): 28 Nov, 19:00–29 Nov, 00:00</title>
+<text x="229" y="89.97" font-size="11" fill="#000000" stroke="#ffcf22" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">28 Nov, 19:00–29 Nov, 00:00</text>
+</g><!--Celeste: 28 Nov, 19:00--><g data-part="celeste" data-role="value"><title>Celeste: 28 Nov, 19:00</title>
+<text x="232" y="119.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">28 Nov, 19:00</text>
+</g><!--Tomás: 28 Nov, 19:00--><g data-part="tomas" data-role="value"><title>Tomás: 28 Nov, 19:00</title>
+<text x="232" y="149.97" font-size="11" fill="#5c5c5c" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">28 Nov, 19:00</text>
+</g><!--Ingrid — On stage (80 witnesses) (verified): 23:30–23:50--><g data-part="ingrid-on-stage-80-witnesses-verified" data-role="value"><title>Ingrid — On stage (80 witnesses) (verified): 23:30–23:50</title>
+<text x="548.4" y="179.97" font-size="11" fill="#5c5c5c" text-anchor="end" stroke="#ffffff" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">23:30–23:50</text>
+</g><!--Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47--><g data-part="display-case-open-intake-auth-closed-verified" data-role="value"><title>Display case — Open (intake/auth) &amp; closed (verified): 19:05–23:47</title>
+<text x="235.1" y="209.97" font-size="11" fill="#000000" stroke="#ffcf22" stroke-width="3" stroke-linejoin="round" paint-order="stroke" data-role="value">19:05–23:47</text>
+</g></g>
+</svg>
