@@ -264,7 +264,12 @@ let queue: Spoken[] = [];
 let current: Spoken | null = null;
 export const isSpeaking = () => current !== null;
 
-export const ttsUrl = (who: string, text: string) => `/api/tts?who=${encodeURIComponent(who)}&t=${encodeURIComponent(text)}`;
+// Story mode speaks through its own endpoint, with its own cast.
+let ttsBase = "/api/tts";
+export const setTtsBase = (base: string) => {
+  ttsBase = base;
+};
+export const ttsUrl = (who: string, text: string) => `${ttsBase}?who=${encodeURIComponent(who)}&t=${encodeURIComponent(text)}`;
 
 // Fetches a line ahead of time so the server has it cached when it is needed.
 export function preload(who: string, text: string) {

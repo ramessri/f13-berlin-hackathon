@@ -1,2 +1,0 @@
-asset cellar_door
-An open wooden cellar hatch in the ground with stone steps going down into darkness for a top-down RPG video game, seen from a three-quarter view. Flat colours, bold dark outline, transparent background, one object only.

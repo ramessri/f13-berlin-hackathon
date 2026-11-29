@@ -1,2 +1,0 @@
-asset rock
-A grey boulder for a top-down RPG video game, seen from a three-quarter view. Flat colours, bold dark outline, transparent background, one object only.

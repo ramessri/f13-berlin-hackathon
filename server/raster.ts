@@ -124,6 +124,88 @@ export function spritePixels(svg: string, w: number, h: number, opts: { outline?
   return p;
 }
 
+// A portrait cut from a full-length character drawing: the head and shoulders, as a square.
+// Saves F13 a second picture per character.
+export function headPixels(svg: string, size: number): Pixels {
+  const big = renderSvg(svg, 640);
+  const b = bbox(big);
+  const side = Math.max(8, Math.min(b.w, Math.round(b.h * 0.55)));
+  const sx = b.x + (b.w - side) / 2;
+  const pad = 1;
+  const inner = size - pad * 2;
+  const small = resample(big, sx, b.y, side, side, inner, inner);
+  const out = new Uint8Array(size * size * 4);
+  for (let y = 0; y < inner; y++) {
+    for (let x = 0; x < inner; x++) {
+      const s = (y * inner + x) * 4, o = ((y + pad) * size + x + pad) * 4;
+      if (small.data[s + 3] >= 110) {
+        out[o] = small.data[s]; out[o + 1] = small.data[s + 1]; out[o + 2] = small.data[s + 2]; out[o + 3] = 255;
+      }
+    }
+  }
+  const p: Pixels = { w: size, h: size, data: out };
+  posterize(p, 24);
+  outline(p);
+  return p;
+}
+
+// ---------- story mode: smooth, high-resolution pictures ----------
+// Classic mode snaps F13's art to a pixel grid (above). Story mode keeps it smooth: full
+// colour, soft anti-aliased edges, no posterising and no pixel outline.
+
+// An object or character: trimmed to its drawing and fitted inside maxW by maxH, keeping its shape.
+export function smoothSprite(svg: string, maxW: number, maxH: number): Pixels {
+  const big = renderSvg(svg, Math.max(768, maxW * 4));
+  const b = bbox(big, 6);
+  const scale = Math.min(maxW / b.w, maxH / b.h);
+  const w = Math.max(1, Math.round(b.w * scale)), h = Math.max(1, Math.round(b.h * scale));
+  return resample(big, b.x, b.y, b.w, b.h, w, h);
+}
+
+// A portrait cut from a full-length drawing: head and shoulders, as a smooth square.
+export function smoothHead(svg: string, size: number): Pixels {
+  const big = renderSvg(svg, 900);
+  const b = bbox(big, 6);
+  const side = Math.max(8, Math.min(b.w, Math.round(b.h * 0.42)));
+  return resample(big, b.x + (b.w - side) / 2, b.y, side, side, size, size);
+}
+
+// A ground or wall texture that repeats without seams: the middle of the drawing, then
+// cross-faded with a copy of itself shifted by half, so the edges match when tiled.
+export function smoothTile(svg: string, size: number): Pixels {
+  const big = renderSvg(svg, size * 6);
+  const b = bbox(big, 200);
+  const side = Math.floor(Math.min(b.w, b.h) * 0.8);
+  const sx = b.x + Math.floor((b.w - side) / 2), sy = b.y + Math.floor((b.h - side) / 2);
+  const src = resample(big, sx, sy, side, side, size, size);
+  // Fill anything see-through with the average colour.
+  let r = 0, g = 0, bl = 0, n = 0;
+  for (let i = 0; i < src.data.length; i += 4) {
+    if (src.data[i + 3] > 128) { r += src.data[i]; g += src.data[i + 1]; bl += src.data[i + 2]; n++; }
+  }
+  const avg = n ? [r / n, g / n, bl / n] : [120, 120, 120];
+  for (let i = 0; i < src.data.length; i += 4) {
+    const a = src.data[i + 3] / 255;
+    for (let c = 0; c < 3; c++) src.data[i + c] = src.data[i + c] * a + avg[c] * (1 - a);
+    src.data[i + 3] = 255;
+  }
+  const out = new Uint8Array(size * size * 4);
+  const half = size / 2;
+  for (let y = 0; y < size; y++) {
+    for (let x = 0; x < size; x++) {
+      // 1 in the middle, 0 at the edges: the edges come from the shifted copy, whose
+      // edges are the original's middle, which is continuous across the wrap.
+      const fx = 1 - Math.abs(x + 0.5 - half) / half, fy = 1 - Math.abs(y + 0.5 - half) / half;
+      const m = Math.min(1, Math.min(fx, fy) * 2.2);
+      const o = (y * size + x) * 4;
+      const s = (((y + half) % size) * size + ((x + half) % size)) * 4;
+      for (let c = 0; c < 3; c++) out[o + c] = src.data[o + c] * m + src.data[s + c] * (1 - m);
+      out[o + 3] = 255;
+    }
+  }
+  return { w: size, h: size, data: out };
+}
+
 // Thin gaps between F13's shapes show through as holes. Holes that cannot be reached
 // from outside the sprite become dark lines, and the silhouette gets a dark edge.
 function outline(p: Pixels) {

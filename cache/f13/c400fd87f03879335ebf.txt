@@ -1,2 +1,0 @@
-asset water
-Seamless square ground texture for a top-down RPG video game: calm blue water with small white wave marks, seen from directly above. The texture fills the entire canvas from edge to edge. Flat colours. No objects, no border.

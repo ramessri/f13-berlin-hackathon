@@ -1,4 +1,118 @@
-# Four Minutes Dark
+# Pocket Mysteries
+
+Every run is a new mystery, written by Gemini before you start and drawn by F13 while you play. Each one is a different kind of case, a different world and a different puzzle. One run is a whodunit on a 1934 Alpine express; the next is confirming a discovery on an orbital observatory. You explore connected rooms in a 2000s-style adventure game, question people out loud, search things, use items on other things, enter codes and walk back and forth to piece it together.
+
+The original game, **Four Minutes Dark**, is still here at `/?classic`, unchanged (see below).
+
+## Story mode
+
+```sh
+npm install
+npm start          # http://localhost:4400
+```
+
+Keys in `.env` (git-ignored): `ESPRESSO_API_KEY` (F13), `GEMINI_API_KEY`, `GRADIUM`.
+
+On the title screen, press **New Adventure** to get a fresh kind of case and setting, or choose one (Whodunit, Discovery, Document hunt, Find them), or type your own setting or premise.
+
+| Do this | With |
+| --- | --- |
+| Walk, go through a door | Arrow keys or WASD; walk into an open door |
+| Talk | Walk up to someone, hold Space and speak, release to send |
+| Type instead | E next to someone, type, Enter |
+| Examine or search something | E next to it |
+| Use an item on something | Pick it in the inventory (click or 1–9), then E next to the thing |
+| Show an item or a statement | Pick it while talking and press "Show to…", or just mention it |
+| Enter a code | E at the keypad or lock, then type it or hold Space and say it |
+| Go back to a room | Walk there, or click it on the map |
+| Accuse (whodunit) | "Make your accusation" once the evidence is in; click or say a name |
+| Hint, mute, menu | H, M, Q |
+
+### Kinds of case
+
+| Kind | You win by |
+| --- | --- |
+| **Whodunit** | Naming the culprit once the key clues are found. Suspects have alibis and motives, and statements you collect can be shown to others to catch a lie. Two wrong accusations and the case goes cold. |
+| **Discovery** | Gathering parts, readings or samples across the station or camp and using them at the main instrument |
+| **Document hunt** | Tracking down clearances, ciphers and keys to unlock and recover a specific file |
+| **Find them** | Following trails, witnesses and tools to a missing pet, person or object |
+
+### How a run is built
+
+1. **Code picks the frame, away from recent runs.** It chooses the kind of case, a setting, the room count (3 to 5) and how the rooms connect: a line, a hub, a corridor with a side room, or a loop. It also picks the puzzle pattern: fetching something from one room to use in another, catching a lie with evidence from elsewhere, combining clues from several rooms, or carrying a code from one room to another. None of these repeat the last run, and recent setting types are skipped. Code lays the rooms out on a grid, so every passage has a real wall and the map has real positions.
+2. **Gemini writes everything in that frame** (`server/story/generate.ts`). This covers the places, their materials, 2 to 4 setting-specific props per room, 0 to 2 people per room, the passages and their locks, and a puzzle graph spanning the rooms. It also writes a HUD colour theme. Gemini is given the names, rooms, items and props of recent runs and told not to reuse them.
+3. **The game checks the story can be finished** (`server/story/graph.ts`). A simulator plays it from the start room. It rejects circular requirements, rooms or steps that can never be reached, items nobody gives, codes the player is never shown, and dangling ids. It also rejects stories where nothing depends on another room. Small slips are fixed in code. Otherwise the reasons go back to Gemini for another try. After three tries, a hand-written story is used (`case/stories/`).
+
+### How it stays fair
+
+The rules are plain code (`server/story/engine.ts`). A puzzle step can be done only when its requirements are done, you hold any item it needs, and you are in its room doing the matching action. A fast Gemini call only classifies what you said: which of the person's open topics you asked about, and what you showed. What a person reveals goes into the actor's prompt only once the rules have opened it. A culprit's guilt is never in it at all, so no wording can get either out early. The browser never receives an untold secret, the culprit's motive or their confession.
+
+The objectives list shows what can be done now, things in this room first, and says which room the rest are in. H gives a spoken hint that names the room to head back to.
+
+### Art: the 2000s adventure look, drawn while you play
+
+F13 draws every floor, wall, prop, person, item and passage. The prompts ask for an early-to-mid 2000s PC adventure style: shaded, pre-rendered 2.5D, realistic materials. Each prompt carries the run's own setting and art direction, so no two runs share pictures. The pictures are served smooth and high-resolution (`smoothSprite`, `smoothTile`, `smoothHead` in `server/raster.ts`). Tiles are cross-faded so they repeat without a seam. Classic mode keeps its pixel-art path unchanged.
+
+- **A queue draws nearest first.** F13 starts on the start room the moment the story is written, while the intro plays, then works outward by distance through the room graph. It follows you as you move.
+- **Stand-ins are themed until F13 finishes.** They are drawn in code from each room's own words: steel plating with rivets, flagstones, planks, lawn, carpet. F13's picture is swapped in live when it arrives.
+- **Rooms have atmosphere** from their own light colour, a vignette, and particles chosen by Gemini: dust, pollen, starlight, glow, rain, snow, embers, bubbles or leaves.
+- **Waits are short.** Entering a room for the first time while its art is still coming shows the progress and lets you in after `DOOR_WAIT_MS` (20 s) at most.
+- **Cut-off characters are redrawn.** If F13 draws a character from the waist up, it is drawn once more as a full figure.
+- **The map** in the sidebar shows every room on its grid, with passages dashed and padlocked while locked. Visited rooms show a live thumbnail made from their art, with a dot where you stand, and can be clicked to travel back. Unvisited rooms stay fogged and show only their progress. Every picture is listed as drawn, being drawn (with a timer) or waiting, under generic names.
+
+### The interface
+
+The interface is styled like a casual game: a bright blue backdrop, navy cards with thick dark outlines and a 3D drop edge, glossy two-tone buttons (yellow, green, red, blue), and Lilita One and Fredoka for type. Each run's theme adds a touch of its own colour.
+
+The left sidebar has:
+
+- a profile header (your character in a hexagon badge, the kind of case, rooms visited);
+- counters for F13's pictures and the clues you hold. The green "+" asks for a hint;
+- the goal, and three tabs:
+  - **Goals:** what you can do now, each card saying whether it's in this room or which room to go to. In a whodunit, the Accuse button is here too.
+  - **Notes, the case notebook:** a pinned **Keep in mind** card with every code you've been shown (and where it goes, or where you used it) and every locked door you've tried (and what it needs). Below that, a log of everything, newest first, filtered by Clues, Talk or Hints: what people told you, what you found or read, doors that opened, each hint and every conversation in short. A red count shows notes you haven't read.
+  - **Map:** the room graph, filling in as F13 draws.
+- buttons for a hint, sound, the map and the menu.
+
+**No idle waits.**
+
+- **While Gemini writes:** the writing screen shows how-to-play tips.
+- **While the first room is drawn:** after the opening lines, the sidekick reads the story's backstory.
+- **At the door of a room that isn't drawn yet:** a "Meanwhile…" scene tells that room's history and atmosphere line by line and shows who you'll meet. You go in once the room is ready and the current line has finished.
+
+Gemini writes the backstory and room lore with each story, and any line that would give away a code is dropped.
+
+| Path | What it is |
+| --- | --- |
+| `shared/story.ts` | The story schema: rooms, passages, characters, props, items, puzzle nodes, win conditions, theme |
+| `server/story/generate.ts` | Archetypes, settings, patterns, anti-repetition, the Gemini prompt and schema, repair |
+| `server/story/graph.ts` | Room-graph skeletons, the solvability simulator, validation, healing |
+| `server/story/engine.ts` | The rules: moving, puzzle nodes, items, codes, accusations, objectives, the public view |
+| `server/story/roles.ts` | Gatekeeper and actor for story characters |
+| `server/story/art.ts` | Pictures per story, prompts, the F13 queue, themed stand-ins, PNGs |
+| `server/story/routes.ts` | `/api/story/*`, voices, saved stories |
+| `src/story/Room.ts`, `layout.ts` | The room (Phaser): floor plans, doors on any wall, lighting and particles |
+| `src/story/StoryApp.tsx`, `MiniMap.tsx`, `story.css` | The interface |
+
+Every story written is saved in `saves/stories/` and listed under "Play again" on the title screen. Stories saved before this version are ignored.
+
+```sh
+npm run story:write              # write one story with Gemini and print it
+npm run story:draw               # draw every picture of the newest saved story ahead of time
+npm run story:draw -- <id>       # ...or of a given one
+STORY=<id> npm start             # start the server with that story loaded (for demos)
+STORY_DEBUG=<folder> npm start   # keep Gemini's raw answers, to see why a story was rejected
+```
+
+| Variable | Default | |
+| --- | --- | --- |
+| `STORY_MODEL` | `gemini-3.5-flash` | Writes the story, about 20–40 s including checks |
+| `DOOR_WAIT_MS` | `20000` | How long a first visit waits for the room's art |
+| `F13_CONCURRENCY` | `3` | Parallel F13 requests (story mode and classic) |
+
+---
+
+# Four Minutes Dark (classic, `/?classic`)
 
 A fifteen-minute voice interrogation mystery, played as a top-down 2D RPG. A 31-carat diamond was swapped for glass at an auction during a four-minute blackout. You walk the insurer's investigator around a manor and its garden and question five suspects out loud. Each suspect is an AI character who knows part of the truth and gives it up only when asked the right question or shown the right evidence.
 
@@ -10,7 +124,7 @@ A fifteen-minute voice interrogation mystery, played as a top-down 2D RPG. A 31-
 
 ```sh
 npm install
-npm start          # builds the web app, then serves the game at http://localhost:4400
+npm start          # builds the web app, then serves the game: http://localhost:4400/?classic
 ```
 
 Needs Node 23.6 or newer. Keys are read from `.env` (git-ignored):
@@ -126,4 +240,4 @@ Run `test:path` and `test:leaks` before a demo.
 - **Documents.** The three data charts (sensor log, scale log, door log) open as F13's drawing. The other four open as a typed copy, with F13's drawing one click away, because F13 lays plain tables out loosely. `npm run docs` draws all seven ahead of time; the game also does it during the briefing.
 - **Speech.** Gradium's one-shot transcription takes about as long as the recording, so push-to-talk streams audio to Gradium while Space is held. The words are back about 0.4 seconds after release.
 - **Noor.** Her briefing, hints, search reports and event lines are written in the truth file and spoken by Gradium, not generated per line. Her epilogue is written by the judge.
-- **Not built:** the case generator and a second case (both listed as stretch).
+- **Case generator:** built as story mode (above). It writes shorter, room-by-room mysteries rather than full interrogation cases like this one.

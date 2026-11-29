@@ -1,2 +1,0 @@
-document c4_receipt
-Create a table titled "Quincaillerie Morel - Hardware - till receipt, 14 December, 17:42" with columns Item, Quantity, Price and these rows: Plug-in timer switch (24h programmable), 1, 24.90 EUR; TOTAL, , 24.90 EUR. Caption under the table: "Paid by card ending 4471. Found in the coat of Dr I. Solberg." Style: a clean printed document on ivory paper #F3EBD8, brass #C8A24A lines, dark navy #0E1A2B typewriter text, alarm red #C8372D only where stated. Thin even lines, no gradients, no shadows.

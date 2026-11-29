@@ -1,7 +1,27 @@
+# Secrets
 .env
+.env.*
+
+# Dependencies and builds
 node_modules/
 dist/
+coverage/
+
+# Generated at run time: F13 drawings, rendered PNGs, speech, saved games and stories
+cache/
 saves/
-cache/tts/
-cache/png/
+
+# Logs and scratch files
+*.log
+npm-debug.log*
+*.tmp
+
+# Editor and OS files
+.vscode/
+.idea/
 .DS_Store
+Thumbs.db
+desktop.ini
+
+# Claude Code's personal settings
+.claude/settings.local.json

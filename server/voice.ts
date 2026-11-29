@@ -14,9 +14,15 @@ const KEYWORDS = [
   "Halcyon", "Verreaux", "Noor", "blackout", "carat", "carats", "appraisal", "authentication", "gemologist",
 ];
 
+// Story mode swaps in the names of the story being played.
+let activeKeywords = KEYWORDS;
+export function setKeywords(words: string[] | null) {
+  activeKeywords = words?.length ? [...new Set(words)].slice(0, 60) : KEYWORDS;
+}
+
 export async function transcribe(wav: Buffer): Promise<string> {
   if (!config.gradiumKey) throw new Error("No Gradium key in .env (GRADIUM).");
-  const cfg = { language: "en", keywords: { words: KEYWORDS, boost: 3 } };
+  const cfg = { language: "en", keywords: { words: activeKeywords, boost: 3 } };
   const url = `${config.gradiumBase}/speech/asr?json_config=${encodeURIComponent(JSON.stringify(cfg))}`;
   const response = await fetch(url, {
     method: "POST",
@@ -77,7 +83,7 @@ export function sttOpen(): string {
   ws.onopen = () => {
     ws.send(JSON.stringify({
       type: "setup", model_name: "default", input_format: "pcm_16000",
-      json_config: { language: "en", keywords: { words: KEYWORDS, boost: 3 } },
+      json_config: { language: "en", keywords: { words: activeKeywords, boost: 3 } },
     }));
   };
   ws.onmessage = (event) => {
