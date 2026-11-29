@@ -2,7 +2,7 @@
   "name": "four-minutes-dark",
   "private": true,
   "type": "module",
-  "description": "A fifteen-minute voice interrogation mystery, played as a top-down 2D RPG.",
+  "description": "Pocket Mysteries: a new voice-played mystery written by Gemini and drawn by F13 every game, plus the classic case Four Minutes Dark.",
   "scripts": {
     "dev": "concurrently -k -n server,web \"node --watch-path=server --watch-path=case server/index.ts\" \"vite\"",
     "build": "vite build",
@@ -14,7 +14,9 @@
     "test:path": "node scripts/play-shortest-path.ts",
     "test:leaks": "node scripts/adversarial.ts",
     "saves": "node scripts/make-demo-saves.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "story:write": "node scripts/try-story.ts",
+    "story:draw": "node scripts/draw-story.ts"
   },
   "engines": {
     "node": ">=23.6"

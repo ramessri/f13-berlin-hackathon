@@ -20,6 +20,10 @@ export const config = {
   gatekeeperModel: env("GATEKEEPER_MODEL", "gemini-3.5-flash-lite"),
   actorModel: env("ACTOR_MODEL", "gemini-3.5-flash"),
   judgeModel: env("JUDGE_MODEL", "gemini-3.8-flash"),
+  // Story mode: the model that writes a whole mystery before the game starts.
+  storyModel: env("STORY_MODEL", "gemini-3.5-flash"),
+  // Story mode: how long the door waits for the next room's art before letting the player in.
+  doorWaitMs: Number(env("DOOR_WAIT_MS", "20000")),
   // Live F13 redraws of the board and timeline. Set F13_LIVE=0 to use only the code-drawn pages.
   f13Live: env("F13_LIVE", "1") !== "0",
   cacheDir: path.join(ROOT, "cache"),

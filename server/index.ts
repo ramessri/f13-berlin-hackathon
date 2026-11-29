@@ -14,6 +14,7 @@ import { f13, f13Cached } from "./f13.ts";
 import { boardPrompt, boardSvg, caseFilePrompt, docPrompt, docSvg, timelinePrompt, timelineSvg } from "./folder.ts";
 import { actor, gatekeeper, judge } from "./roles.ts";
 import { ROOT, loadTruth } from "./truth.ts";
+import { preloadStory, storyRoute } from "./story/routes.ts";
 import { speak, sttChunk, sttClose, sttOpen, transcribe } from "./voice.ts";
 
 const truth = loadTruth();
@@ -252,6 +253,9 @@ async function route(req: IncomingMessage, res: ServerResponse) {
   const p = url.pathname;
   const post = req.method === "POST";
 
+  // Story mode: generated mysteries, one room at a time.
+  if (await storyRoute(req, res, url, send, readJson)) return;
+
   if (p === "/api/state") return send(res, 200, { state: view(), missingKeys: missingKeys(), assets: assetList(), briefing: truth.briefing });
 
   if (p === "/api/events") {
@@ -434,6 +438,7 @@ const server = createServer((req, res) => {
 });
 
 if (existsSync(AUTOSAVE) && process.env.RESUME === "1") load(AUTOSAVE);
+preloadStory(process.env.STORY);
 
 server.listen(config.port, config.host, () => {
   console.log(`Four Minutes Dark server: http://localhost:${config.port}`);

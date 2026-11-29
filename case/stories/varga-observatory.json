@@ -1,0 +1,436 @@
+{
+  "archetype": "murder_mystery",
+  "title": "Death Under the Comet",
+  "premise": "On the night the Halberd comet passed, hotelier Aurelio Brandt was found dead beside the great telescope of the Varga Observatory Hotel, a cold cup of cocoa at his elbow. The pass is snowed in. Three guests and staff had reason to want him gone.",
+  "goal": "Find out who poisoned Aurelio Brandt, and name them",
+  "setting": "the Varga Observatory Hotel, an Art Deco mountain hotel built around a working observatory dome, snowed in for the night",
+  "setting_category": "mountain",
+  "style": "Moody amber lamplight, mahogany panelling, brass instruments and cold blue starlight through frosted glass.",
+  "theme": {
+    "accent": "#e3a74f",
+    "accent2": "#d4776a",
+    "panel": "#1a1210",
+    "ink": "#f3e8dc",
+    "surface": "wood",
+    "mood": "moody amber and mahogany"
+  },
+  "topology": "loop",
+  "pattern": "testimony_contradiction",
+  "player": {
+    "title": "Inspector",
+    "look": "a police inspector in a charcoal overcoat with a turned-up collar, a grey scarf and leather gloves, holding a notebook"
+  },
+  "sidekick": {
+    "name": "Sergeant Pell",
+    "look": "a sharp-eyed woman in her thirties with a tight auburn bun, a police radio and a tweed jacket"
+  },
+  "intro": [
+    "Inspector, it's Pell. Brandt was found in the dome an hour ago. Poison, the doctor thinks, in his cocoa.",
+    "Nobody leaves until the snowplough comes. Start at reception with the concierge."
+  ],
+  "start": "r1",
+  "rooms": [
+    {
+      "id": "r1",
+      "name": "The Grand Lobby",
+      "blurb": "Art Deco brass, a roaring fire and nobody sleeping.",
+      "intro": "The lobby. Bruno the concierge runs this place. Ask him about the keys.",
+      "outdoor": false,
+      "floor": "polished black and gold Art Deco marble floor with a sunburst inlay",
+      "wall": "dark mahogany wall panelling with brass Art Deco trim and frosted sconces",
+      "ambience": "embers",
+      "light": "#ffc27a",
+      "layout": 1,
+      "pos": {
+        "x": 0,
+        "y": 0
+      },
+      "lore": [
+        "The lobby's sunburst floor was laid in Italian marble the year the hotel opened. Bruno Castellane has stood behind that desk for twenty-two years and three owners.",
+        "Guests say the concierge knows every secret in the building. Guests are right."
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "The Star Library",
+      "blurb": "Star atlases, leather chairs and a lift to the dome.",
+      "intro": "Dr Varga is in the library. Careful, she's sharper than all of us.",
+      "outdoor": false,
+      "floor": "deep green patterned carpet with a constellation border",
+      "wall": "floor-to-ceiling walnut bookshelves full of leather-bound star atlases",
+      "ambience": "dust",
+      "light": "#ffd9a0",
+      "layout": 6,
+      "pos": {
+        "x": 1,
+        "y": 0
+      },
+      "lore": [
+        "The Star Library holds atlases older than the hotel, some hand-coloured by monks who never saw a telescope. Dr Varga reads here every night, alone, by the green lamp."
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "The Observatory Dome",
+      "blurb": "Where Brandt died, under the comet.",
+      "intro": "This is where they found him. Look closely at everything.",
+      "outdoor": false,
+      "floor": "riveted brass and steel observation deck plating",
+      "wall": "curved riveted steel dome wall with frosted glass slits showing the night sky",
+      "ambience": "stars",
+      "light": "#9fc4ff",
+      "layout": 3,
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "lore": [
+        "The great refractor took two winters to haul up the mountain, lens wrapped in eiderdown. The dome turns on bronze rollers and still sings when the wind is from the north.",
+        "Brandt wanted it gone. A cocktail bar under the stars, he said. He'd already ordered the chandeliers."
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "The Hotel Kitchen",
+      "blurb": "Copper pans, cold stoves and a chef with a temper.",
+      "intro": "The kitchen. That cocoa was made in here.",
+      "outdoor": false,
+      "floor": "black and white hexagonal kitchen tiles, scrubbed but scuffed",
+      "wall": "white glazed brick tiles with hanging copper pans",
+      "ambience": "glow",
+      "light": "#ffe6c0",
+      "layout": 4,
+      "pos": {
+        "x": 0,
+        "y": 1
+      },
+      "lore": [
+        "The kitchen runs on a cast-iron range older than anyone working it. Chef Okafor came from Lagos by way of Lyon, and he has never once served a cold dish he didn't mean to."
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "a": "r1",
+      "b": "r2",
+      "side": "east",
+      "name": "the library doors",
+      "look": "tall mahogany double doors with brass star-shaped handles",
+      "lock": null,
+      "locked_text": ""
+    },
+    {
+      "id": "p2",
+      "a": "r2",
+      "b": "r3",
+      "side": "south",
+      "name": "the dome lift",
+      "look": "an Art Deco brass lift cage with a folding gate and a keypad",
+      "lock": "n5",
+      "locked_text": "The dome lift wants a four-digit code."
+    },
+    {
+      "id": "p3",
+      "a": "r3",
+      "b": "r4",
+      "side": "west",
+      "name": "the service stair",
+      "look": "a narrow iron service stair door with a bolt",
+      "lock": "n6",
+      "locked_text": "The service stair is bolted from the dome side."
+    },
+    {
+      "id": "p4",
+      "a": "r4",
+      "b": "r1",
+      "side": "north",
+      "name": "the kitchen swing door",
+      "look": "a padded swing door with a round porthole window",
+      "lock": null,
+      "locked_text": ""
+    }
+  ],
+  "characters": [
+    {
+      "id": "c_bruno",
+      "room": "r1",
+      "name": "Bruno Castellane",
+      "role": "the concierge",
+      "gender": "male",
+      "look": "a slim, immaculate concierge in his fifties with slicked silver hair, a burgundy tailcoat and white gloves",
+      "persona": "Discreet, smooth, knows every secret in the building and sells none of them cheaply.",
+      "voice": "soft and courteous",
+      "knows": [
+        "Mr Brandt was not an easy employer, Inspector.",
+        "Every key to the dome is signed out in my ledger."
+      ],
+      "suspect": {
+        "alibi": "I was at my desk all night signing in guests and keys.",
+        "motive": "Brandt was about to sack him for skimming the accounts."
+      }
+    },
+    {
+      "id": "c_ilse",
+      "room": "r2",
+      "name": "Dr Ilse Varga",
+      "role": "the resident astronomer",
+      "gender": "female",
+      "look": "a tall woman in her forties with cropped grey-blonde hair, round wire spectacles, a cream cable-knit sweater and a long tweed skirt",
+      "persona": "Brilliant, cool, impatient with fools, very protective of her observatory.",
+      "voice": "precise and dry",
+      "knows": [
+        "Brandt wanted to turn my dome into a cocktail bar.",
+        "The comet was at its brightest at eleven."
+      ],
+      "suspect": {
+        "alibi": "I was here in the library all evening with my charts. I never went up to the dome.",
+        "motive": "Brandt was selling the observatory she built out from under her."
+      }
+    },
+    {
+      "id": "c_okafor",
+      "room": "r4",
+      "name": "Chef Remi Okafor",
+      "role": "the head chef",
+      "gender": "male",
+      "look": "a broad-shouldered chef in his thirties with a shaved head, a stained white double-breasted jacket and a red neckerchief",
+      "persona": "Hot-tempered, honest to a fault, furious that his cocoa is under suspicion.",
+      "voice": "loud and fast",
+      "knows": [
+        "My cocoa is perfect. Somebody put something in it after it left my kitchen.",
+        "Brandt owed me three months' wages."
+      ],
+      "suspect": {
+        "alibi": "I was in my kitchen all night. Ask anyone who wanted a sandwich.",
+        "motive": "Brandt owed him three months' wages."
+      }
+    }
+  ],
+  "props": [
+    {
+      "id": "p_desk",
+      "room": "r1",
+      "name": "the reception desk",
+      "look": "a curved Art Deco reception desk in walnut and brass with a bell and a guest ledger",
+      "size": "large"
+    },
+    {
+      "id": "p_keyboard",
+      "room": "r1",
+      "name": "the key cabinet",
+      "look": "a glass-fronted brass key cabinet with numbered hooks",
+      "size": "medium"
+    },
+    {
+      "id": "p_catalogue",
+      "room": "r2",
+      "name": "the card catalogue",
+      "look": "a tall oak card catalogue with dozens of small brass-handled drawers",
+      "size": "medium"
+    },
+    {
+      "id": "p_liftpanel",
+      "room": "r2",
+      "name": "the lift keypad",
+      "look": "a brass lift keypad with ivory number buttons set in a mahogany panel",
+      "size": "small"
+    },
+    {
+      "id": "p_lamp",
+      "room": "r2",
+      "name": "the reading lamp",
+      "look": "a green glass banker's reading lamp on a leather-topped side table",
+      "size": "small"
+    },
+    {
+      "id": "p_telescope",
+      "room": "r3",
+      "name": "the great telescope",
+      "look": "a huge brass refracting telescope on a riveted iron mount, pointed at the sky",
+      "size": "large"
+    },
+    {
+      "id": "p_charttable",
+      "room": "r3",
+      "name": "the star chart table",
+      "look": "a wide oak chart table covered in star maps, a brass orrery and a cold cup of cocoa",
+      "size": "medium"
+    },
+    {
+      "id": "p_stove",
+      "room": "r4",
+      "name": "the range stove",
+      "look": "a black cast-iron range stove with copper pans and a simmering pot",
+      "size": "large"
+    },
+    {
+      "id": "p_spices",
+      "room": "r4",
+      "name": "the spice rack",
+      "look": "a wall-mounted wooden spice rack of labelled glass jars",
+      "size": "small"
+    }
+  ],
+  "items": [
+    {
+      "id": "t_bruno",
+      "name": "Bruno's statement",
+      "look": "",
+      "description": "Bruno: only Dr Varga and Chef Okafor came near the dome keys tonight.",
+      "kind": "testimony"
+    },
+    {
+      "id": "t_ilse",
+      "name": "Dr Varga's alibi",
+      "look": "",
+      "description": "Dr Varga: she was in the library all evening and never went up to the dome.",
+      "kind": "testimony"
+    },
+    {
+      "id": "t_chef",
+      "name": "Chef Okafor's statement",
+      "look": "",
+      "description": "Chef Okafor: Dr Varga came down at eleven and carried the cocoa up herself.",
+      "kind": "testimony"
+    },
+    {
+      "id": "i_vial",
+      "name": "the foxglove vial",
+      "look": "a tiny empty glass vial with a cork, labelled 'digitalis' and monogrammed I.V. in gold",
+      "description": "Empty. Foxglove extract, from the observatory's darkroom supplies, monogrammed I.V.",
+      "kind": "object"
+    }
+  ],
+  "puzzle": [
+    {
+      "id": "n1",
+      "room": "r1",
+      "objective": "Find out who could reach the dome",
+      "action": {
+        "type": "ask",
+        "character": "c_bruno",
+        "topic": "the dome keys",
+        "ask_example": "Who signed out a key to the dome tonight?"
+      },
+      "requires": [],
+      "gives": [
+        "t_bruno"
+      ],
+      "reveals": "Only two people, Inspector. Dr Varga, as always, and Chef Okafor, who took the cocoa tray up at a quarter to eleven.",
+      "done_line": "Varga and the chef. Let's hear both of them."
+    },
+    {
+      "id": "n2",
+      "room": "r2",
+      "objective": "Hear Dr Varga's side",
+      "action": {
+        "type": "ask",
+        "character": "c_ilse",
+        "topic": "where she was at eleven",
+        "ask_example": "Where were you at eleven o'clock, when the comet was brightest?"
+      },
+      "requires": [
+        "n1"
+      ],
+      "gives": [
+        "t_ilse"
+      ],
+      "reveals": "Here, with my charts, all evening. I never went up. I could see the comet perfectly well from the window.",
+      "done_line": "Odd, for an astronomer to skip the comet. Let's check with the kitchen."
+    },
+    {
+      "id": "n3",
+      "room": "r4",
+      "objective": "Trace the cocoa",
+      "action": {
+        "type": "ask",
+        "character": "c_okafor",
+        "topic": "the cocoa",
+        "ask_example": "Tell me about the cocoa you made for Mr Brandt."
+      },
+      "requires": [
+        "n1"
+      ],
+      "gives": [
+        "t_chef"
+      ],
+      "reveals": "I made it, yes. But I never took it up. Dr Varga came down at eleven and carried the tray up to the dome herself. Said she wanted to show him the comet.",
+      "done_line": "That's not what Dr Varga told us. Take the chef's word back to her."
+    },
+    {
+      "id": "n4",
+      "room": "r2",
+      "objective": "Catch Dr Varga's lie",
+      "action": {
+        "type": "show",
+        "character": "c_ilse",
+        "item": "t_chef"
+      },
+      "requires": [
+        "n2",
+        "n3"
+      ],
+      "gives": [],
+      "reveals": "Very well. I went up, I showed him the comet, I came down. He was alive when I left. The lift code is 1987, the year I built that dome. Look for yourself.",
+      "done_line": "One-nine-eight-seven. The keypad by the lift."
+    },
+    {
+      "id": "n5",
+      "room": "r2",
+      "objective": "Get into the dome",
+      "action": {
+        "type": "code",
+        "prop": "p_liftpanel",
+        "code": "1987",
+        "prompt": "Dr Varga gave the year she built the dome."
+      },
+      "requires": [
+        "n4"
+      ],
+      "gives": [],
+      "reveals": "The brass gate folds back and the lift hums up into the cold.",
+      "done_line": "We're going up."
+    },
+    {
+      "id": "n6",
+      "room": "r3",
+      "objective": "Search the scene",
+      "action": {
+        "type": "search",
+        "prop": "p_telescope"
+      },
+      "requires": [
+        "n5"
+      ],
+      "gives": [
+        "i_vial"
+      ],
+      "reveals": "Wedged in the telescope's eyepiece housing: a tiny empty vial labelled digitalis, monogrammed I.V. You unbolt the service stair on your way past.",
+      "done_line": "Foxglove. And those initials. I think we know enough, Inspector."
+    }
+  ],
+  "win": {
+    "type": "accuse",
+    "culprit": "c_ilse",
+    "requires": [
+      "n4",
+      "n6"
+    ],
+    "evidence": [
+      "i_vial",
+      "t_chef"
+    ],
+    "motive": "Brandt was selling the observatory she built.",
+    "confession": "He was going to pour cocktails under my telescope. Thirty years of my life, sold for a bar. Yes, I did it. The comet was beautiful, and he never even looked up.",
+    "wrong_line": "That doesn't fit the evidence, Inspector. Who lied about the cocoa?"
+  },
+  "finale": "Dr Varga goes quietly when the snowplough arrives. Fine work, Inspector. The comet won't be back for seventy years.",
+  "ending_title": "Case closed under the comet",
+  "background": [
+    "The Varga Observatory was built in the eighties on the highest shelf of the pass, a working telescope under a copper dome, with an Art Deco hotel grown up around it like ivy.",
+    "Dr Ilse Varga designed the dome herself and has lived under it ever since. Aurelio Brandt bought the hotel three years ago, and the two of them have not agreed on anything since.",
+    "Tonight the Halberd comet passes for the first time in seventy years. The hotel is full of astronomers, journalists and money, and the snow has closed the only road out.",
+    "Somewhere between the cocktail hour and the comet, Brandt took his cocoa up to the dome. He never came down."
+  ]
+}

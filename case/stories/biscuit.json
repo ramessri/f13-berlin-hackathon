@@ -1,0 +1,425 @@
+{
+  "archetype": "find_target",
+  "title": "Where Is Biscuit?",
+  "premise": "Biscuit, a beagle with a nose for trouble, slipped his lead at the Willow Park gates this morning while his owner bought a coffee. The park closes at dusk.",
+  "goal": "Find Biscuit the beagle before the park closes",
+  "setting": "Willow Park, a Victorian city park with a pond, a glasshouse and an old boathouse",
+  "setting_category": "garden",
+  "style": "Late-afternoon golden light, lush greens, weathered Victorian ironwork and warm stone.",
+  "theme": {
+    "accent": "#6fd39a",
+    "accent2": "#e8c27a",
+    "panel": "#111a14",
+    "ink": "#eef3ea",
+    "surface": "foliage",
+    "mood": "natural emerald and warm stone"
+  },
+  "topology": "hub",
+  "pattern": "cross_room_fetch",
+  "player": {
+    "title": "Pet Detective",
+    "look": "a pet detective in a mustard waxed jacket, a red scarf and brown leather boots, carrying a brass magnifying glass"
+  },
+  "sidekick": {
+    "name": "Noor",
+    "look": "a young woman with short dark hair, a radio headset and an orange field jacket"
+  },
+  "intro": [
+    "Afternoon, detective. Biscuit the beagle bolted at the park gates and his owner is in pieces.",
+    "Start with the coffee cart. Rosa sees everything that happens at those gates."
+  ],
+  "start": "r1",
+  "rooms": [
+    {
+      "id": "r1",
+      "name": "Willow Park Gates",
+      "blurb": "Wrought-iron gates, a coffee cart and a very bored constable.",
+      "intro": "This is where he slipped his lead. Rosa at the coffee cart is our best bet.",
+      "outdoor": true,
+      "floor": "pale York stone paving slabs with moss in the joints",
+      "wall": "black Victorian wrought-iron railings in front of a clipped privet hedge",
+      "ambience": "leaves",
+      "light": "#ffd9a0",
+      "layout": 0,
+      "pos": {
+        "x": 1,
+        "y": 1
+      },
+      "lore": [
+        "Those gates came from a Glasgow foundry and took six horses to haul up the hill. The coffee cart has stood beside them for thirty years, three owners and one very famous cappuccino.",
+        "Rosa took the cart over from her uncle. She knows every regular by their dog's name, if not their own."
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "The Duck Pond",
+      "blurb": "Reeds, ducks and a gardener in a mood.",
+      "intro": "The pond. Have a poke around before you bother the gardener.",
+      "outdoor": true,
+      "floor": "lush manicured lawn grass with clover",
+      "wall": "tall green reeds and bulrushes along a mossy stone pond edge",
+      "ambience": "pollen",
+      "light": "#fff0b8",
+      "layout": 5,
+      "pos": {
+        "x": 0,
+        "y": 1
+      },
+      "lore": [
+        "The pond was dug as a boating lake, but the boats sank one by one and the ducks moved in. Mister Okoye has kept the flowerbeds round it for twenty years and takes every dug-up tulip personally."
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "The Old Boathouse",
+      "blurb": "Dusty boats, and something snoring.",
+      "intro": "Shh. Do you hear that? Something in here is snoring.",
+      "outdoor": false,
+      "floor": "old weathered oak planks with gaps showing dark water beneath",
+      "wall": "faded blue clapboard boathouse wall with rope coils and brass hooks",
+      "ambience": "dust",
+      "light": "#cfe0ff",
+      "layout": 2,
+      "pos": {
+        "x": 2,
+        "y": 1
+      },
+      "lore": [
+        "The boathouse hasn't seen a regatta since the pond went to the ducks. Rowing club crests still hang on the walls, faded by decades of afternoon sun.",
+        "People say on still nights you can hear the old oars knocking. It's probably the pipes. Probably."
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "The Palm Glasshouse",
+      "blurb": "Steamy, green and full of orchids.",
+      "intro": "Lovely and warm in here. The keeper looks after the park's keys, I think.",
+      "outdoor": false,
+      "floor": "terracotta quarry tiles, damp and dappled with leaf shadow",
+      "wall": "white-painted Victorian cast-iron glasshouse frame with fogged glass panes",
+      "ambience": "glow",
+      "light": "#d9ffd0",
+      "layout": 7,
+      "pos": {
+        "x": 1,
+        "y": 0
+      },
+      "lore": [
+        "The Palm Glasshouse was shipped from Belgium in four hundred crates and bolted together like a jigsaw. Some of the palms inside are older than the park itself.",
+        "Marguerite Hale has kept it for twenty years, and she keeps every key in the park on her belt, and she counts them every night."
+      ]
+    }
+  ],
+  "passages": [
+    {
+      "id": "p1",
+      "a": "r1",
+      "b": "r2",
+      "side": "west",
+      "name": "the willow arch",
+      "look": "an arch of trained willow branches over a gravel path",
+      "lock": null,
+      "locked_text": ""
+    },
+    {
+      "id": "p2",
+      "a": "r1",
+      "b": "r3",
+      "side": "east",
+      "name": "the boathouse gate",
+      "look": "a weathered blue wooden gate with a heavy iron padlock",
+      "lock": "n5",
+      "locked_text": "The boathouse gate is padlocked. Someone in the park must have the key."
+    },
+    {
+      "id": "p3",
+      "a": "r1",
+      "b": "r4",
+      "side": "north",
+      "name": "the glasshouse doors",
+      "look": "tall white-painted glasshouse double doors with arched glass panes",
+      "lock": null,
+      "locked_text": ""
+    }
+  ],
+  "characters": [
+    {
+      "id": "c_rosa",
+      "room": "r1",
+      "name": "Rosa",
+      "role": "the coffee seller",
+      "gender": "female",
+      "look": "a cheerful woman in her forties with curly black hair in a bun, a green apron over a striped shirt",
+      "persona": "Chatty, kind, a little scatterbrained, adores dogs.",
+      "voice": "bright and quick",
+      "knows": [
+        "Biscuit's owner bought a flat white and turned his back for one second.",
+        "There was barking, and then a squeaky sound, like a toy."
+      ],
+      "suspect": null
+    },
+    {
+      "id": "c_dunmore",
+      "room": "r1",
+      "name": "Constable Dunmore",
+      "role": "the park constable",
+      "gender": "male",
+      "look": "a tall, sleepy park constable in a navy uniform and a peaked cap",
+      "persona": "Slow, polite, has seen nothing all day and is proud of it.",
+      "voice": "slow and deep",
+      "knows": [
+        "I don't do dogs. I do bicycles on the grass.",
+        "The boathouse has been locked since the regatta. The glasshouse keeper keeps the keys."
+      ],
+      "suspect": null
+    },
+    {
+      "id": "c_okoye",
+      "room": "r2",
+      "name": "Mister Okoye",
+      "role": "the park gardener",
+      "gender": "male",
+      "look": "an older man with a grey beard, a straw hat, green dungarees and rubber boots",
+      "persona": "Grumpy about his flowerbeds, soft-hearted underneath.",
+      "voice": "slow and gruff",
+      "knows": [
+        "Something dug up my tulips this morning. Don't ask me what.",
+        "There's been squeaking in my wheelbarrow all afternoon."
+      ],
+      "suspect": null
+    },
+    {
+      "id": "c_marguerite",
+      "room": "r4",
+      "name": "Marguerite Hale",
+      "role": "the glasshouse keeper",
+      "gender": "female",
+      "look": "a brisk woman in her sixties with silver hair under a sun hat, a linen apron and secateurs on her belt",
+      "persona": "Brisk and precise, secretly sentimental about animals.",
+      "voice": "crisp and clipped",
+      "knows": [
+        "Mind the orchids.",
+        "I keep every key in this park on my belt."
+      ],
+      "suspect": null
+    }
+  ],
+  "props": [
+    {
+      "id": "p_cart",
+      "room": "r1",
+      "name": "the coffee cart",
+      "look": "a striped green and cream Victorian coffee cart with a brass espresso machine and an awning",
+      "size": "large"
+    },
+    {
+      "id": "p_bench",
+      "room": "r1",
+      "name": "the park bench",
+      "look": "a cast-iron park bench with green-painted wooden slats",
+      "size": "medium"
+    },
+    {
+      "id": "p_padlock",
+      "room": "r1",
+      "name": "the boathouse gate padlock",
+      "look": "a heavy rusted iron padlock and chain on a gate post",
+      "size": "small"
+    },
+    {
+      "id": "p_wheelbarrow",
+      "room": "r2",
+      "name": "the wheelbarrow",
+      "look": "a battered green wheelbarrow heaped with grass clippings",
+      "size": "medium"
+    },
+    {
+      "id": "p_duckhouse",
+      "room": "r2",
+      "name": "the duck house",
+      "look": "a little wooden duck house on stilts with a shingled roof",
+      "size": "medium"
+    },
+    {
+      "id": "p_lifejackets",
+      "room": "r3",
+      "name": "the pile of life jackets",
+      "look": "a messy heap of faded orange cork life jackets",
+      "size": "medium"
+    },
+    {
+      "id": "p_rowboat",
+      "room": "r3",
+      "name": "the rowing boat",
+      "look": "a varnished wooden rowing boat on trestles with two oars",
+      "size": "large"
+    },
+    {
+      "id": "p_oars",
+      "room": "r3",
+      "name": "the oar rack",
+      "look": "a wall rack of long wooden oars with painted blades",
+      "size": "small"
+    },
+    {
+      "id": "p_potting",
+      "room": "r4",
+      "name": "the potting bench",
+      "look": "a slate-topped potting bench with clay pots, trowels and seed trays",
+      "size": "medium"
+    },
+    {
+      "id": "p_orchids",
+      "room": "r4",
+      "name": "the orchid shelves",
+      "look": "tiered iron shelves of white and purple orchids in glazed pots",
+      "size": "large"
+    }
+  ],
+  "items": [
+    {
+      "id": "t_rosa",
+      "name": "Rosa's account",
+      "look": "",
+      "description": "Rosa: Biscuit chased a squeaky toy duck straight towards the pond.",
+      "kind": "testimony"
+    },
+    {
+      "id": "i_duck",
+      "name": "the squeaky rubber duck",
+      "look": "a bright yellow squeaky rubber duck covered in dog slobber",
+      "description": "Chewed and slobbery. Biscuit carried this a long way.",
+      "kind": "object"
+    },
+    {
+      "id": "i_key",
+      "name": "the boathouse key",
+      "look": "a large old iron key on a brass ring with a paper tag",
+      "description": "Tagged 'Boathouse' in neat handwriting.",
+      "kind": "object"
+    },
+    {
+      "id": "i_biscuit",
+      "name": "Biscuit",
+      "look": "a happy brown, black and white beagle sitting and wagging its tail",
+      "description": "Muddy, very pleased with himself, and found.",
+      "kind": "object"
+    }
+  ],
+  "puzzle": [
+    {
+      "id": "n1",
+      "room": "r1",
+      "objective": "Find out where Biscuit went",
+      "action": {
+        "type": "ask",
+        "character": "c_rosa",
+        "topic": "the squeaky sound",
+        "ask_example": "What was that squeaky sound you heard?"
+      },
+      "requires": [],
+      "gives": [
+        "t_rosa"
+      ],
+      "reveals": "Oh, the squeaking! A little boy dropped a squeaky duck and Biscuit shot off after it, straight through the willow arch to the pond.",
+      "done_line": "The pond, then. Through the willow arch."
+    },
+    {
+      "id": "n2",
+      "room": "r2",
+      "objective": "Follow the trail at the pond",
+      "action": {
+        "type": "search",
+        "prop": "p_wheelbarrow"
+      },
+      "requires": [
+        "n1"
+      ],
+      "gives": [
+        "i_duck"
+      ],
+      "reveals": "Buried in the grass clippings: a slobbery squeaky rubber duck.",
+      "done_line": "That's his duck! Show it to the gardener."
+    },
+    {
+      "id": "n3",
+      "room": "r2",
+      "objective": "Get the gardener talking",
+      "action": {
+        "type": "show",
+        "character": "c_okoye",
+        "item": "i_duck"
+      },
+      "requires": [
+        "n2"
+      ],
+      "gives": [],
+      "reveals": "That toy! A beagle dropped it in my barrow and ran off barking, round to the boathouse. Squeezed under the gate, he did. Marguerite in the glasshouse has the key.",
+      "done_line": "The boathouse is locked. We need Marguerite's key from the glasshouse."
+    },
+    {
+      "id": "n4",
+      "room": "r4",
+      "objective": "Get the boathouse key",
+      "action": {
+        "type": "ask",
+        "character": "c_marguerite",
+        "topic": "the boathouse key",
+        "ask_example": "Could we borrow the key to the boathouse? We think a dog is trapped in there."
+      },
+      "requires": [
+        "n3"
+      ],
+      "gives": [
+        "i_key"
+      ],
+      "reveals": "A dog trapped in my boathouse? Good heavens. Here, take the key, and bring it straight back.",
+      "done_line": "Got the key. Back to the gates and open that padlock."
+    },
+    {
+      "id": "n5",
+      "room": "r1",
+      "objective": "Open the boathouse",
+      "action": {
+        "type": "use",
+        "item": "i_key",
+        "prop": "p_padlock"
+      },
+      "requires": [
+        "n4"
+      ],
+      "gives": [],
+      "reveals": "The old key grinds round and the padlock drops open with a clank.",
+      "done_line": "We're in. Listen for the snoring."
+    },
+    {
+      "id": "n6",
+      "room": "r3",
+      "objective": "Find Biscuit",
+      "action": {
+        "type": "search",
+        "prop": "p_lifejackets"
+      },
+      "requires": [
+        "n5"
+      ],
+      "gives": [
+        "i_biscuit"
+      ],
+      "reveals": "Under the life jackets, curled up and snoring: one muddy beagle, who wakes up and licks your face.",
+      "done_line": "BISCUIT! There you are."
+    }
+  ],
+  "win": {
+    "type": "node",
+    "node": "n6"
+  },
+  "finale": "Biscuit is safe and his owner is crying happy tears into a flat white. Lovely work, detective.",
+  "ending_title": "Biscuit is home",
+  "background": [
+    "Willow Park was laid out in 1874 by a soap magnate who wanted somewhere for his factory hands to breathe. Half the trees are older than the city's trams.",
+    "Biscuit is four, a beagle with a nose that has got him into the bakery, the bandstand and once, famously, the mayor's picnic. He has never been gone this long.",
+    "His owner, Mr Aldous Finch, walks him here every afternoon at the same time, past the same coffee cart, to the same bench. Creatures of habit, the pair of them.",
+    "The park shuts its gates at dusk. After that the keepers lock up and go home, and anything still inside spends the night with the foxes."
+  ]
+}
