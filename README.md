@@ -13,6 +13,21 @@ npm start          # http://localhost:4400
 
 Keys in `.env` (git-ignored): `ESPRESSO_API_KEY` (F13), `GEMINI_API_KEY`, `GRADIUM`.
 
+### Hosting (free, on Render)
+
+`render.yaml` describes one free Render web service.
+
+1. In Render, choose **New > Blueprint**, then pick this repository.
+2. Enter the three keys when asked. They live only in Render, never in the repo.
+3. Render builds with `npm ci && npm run build` and starts `node server/index.ts` on Node 24, then gives you an HTTPS address. The microphone works there.
+
+Things to know:
+
+- **It sleeps.** The free service sleeps after 15 minutes idle; the first visit after that takes 30–50 s to wake it.
+- **Nothing on disk survives a restart.** Saved stories and drawn art go with it, so F13 redraws as people play.
+- **One game for everyone.** The server holds one game at a time, so everyone with the link shares it.
+- **Your keys pay for every visitor.** Anyone with the link uses your Gemini, F13 and Gradium quota.
+
 On the title screen, press **New Adventure** to get a fresh kind of case and setting, or choose one (Whodunit, Discovery, Document hunt, Find them), or type your own setting or premise.
 
 | Do this | With |

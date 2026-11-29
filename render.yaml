@@ -1,0 +1,26 @@
+# Render Blueprint: one free web service running the game server.
+# Render > New > Blueprint > pick this repo. It asks for the three keys on first deploy.
+services:
+  - type: web
+    name: pocket-mysteries
+    runtime: node
+    plan: free
+    region: frankfurt
+    branch: story-mode
+    buildCommand: npm ci && npm run build
+    startCommand: node server/index.ts
+    healthCheckPath: /api/story/state
+    envVars:
+      # The server runs TypeScript directly, which needs Node 23.6 or newer.
+      - key: NODE_VERSION
+        value: "24"
+      # Listen on all interfaces so Render can reach it (PORT is set by Render).
+      - key: HOST
+        value: 0.0.0.0
+      # Keys: entered in the Render dashboard, never committed.
+      - key: ESPRESSO_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GRADIUM
+        sync: false
